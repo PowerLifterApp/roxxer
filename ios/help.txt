@@ -91,6 +91,8 @@ Link: the-watch-in-a-race.html#how-do-i-start-at-my-wave-time
 
 Press the timer button beside Start. Pick the minutes under Starts in, or choose Custom. The Watch counts down and starts the race by itself at zero. Press Start now to begin at once. −5s and +5s nudge the start, and Cancel stops the countdown.
 
+With Health allowed, the countdown keeps running with your wrist down. Without it, raise your wrist as the start comes: the taps may not come, but the race is still timed from the right moment when the Watch wakes.
+
 QUESTION: How do I pause a race?
 Link: the-watch-in-a-race.html#how-do-i-pause-a-race
 
@@ -103,7 +105,7 @@ On the last station, double-tap when you are done. The race finishes.
 
 With Assist on, the Watch may offer Finished? with the finish time it proposes. Press Finish, or press Keep going if you are not done. The Watch keeps recording until you answer.
 
-To end a race early, go to the Controls page and touch and hold End for 1.5 seconds. A tap on End does nothing. A race ended early is saved as Stopped, with the runs and stations you reached.
+To end a race early, go to the Controls page and touch and hold End for 1.5 seconds. The race ends at the moment you began to hold. A tap on End does nothing. With VoiceOver, activate End twice within 5 seconds. A race ended early is saved as Stopped, with the runs and stations you reached.
 
 The summary shows your total and whether the race is Saved on Watch, Saved to Health and On iPhone. Press Done to leave it.
 
@@ -112,10 +114,13 @@ Link: the-watch-in-a-race.html#what-happens-if-the-app-or-my-watch-stops-during-
 
 The Watch keeps a journal as the race goes, and a race needs no iPhone and no signal. If the app closes, the Watch restarts or the battery dies, open Roxxer on the Watch when it is back.
 
-The Start page shows Race in progress with the time, and two buttons:
+The Start page shows Race in progress with the time, and these buttons:
 
 - Resume race rebuilds your splits from the journal and carries on.
+- Save keeps what was recorded and ends the race at its last split, for a race you are no longer in. It shows once there is a split.
 - Discard throws the unfinished race away, after asking you to confirm with Discard race.
+
+If the page also says File damaged: splits may be missing, part of the journal could not be read, and the race goes on from what could.
 
 Practice is not offered while an unfinished race is waiting.
 
@@ -183,7 +188,7 @@ Link: formats-goals-and-pacing.html#how-do-i-set-a-goal-time
 
 Open Settings → Race → Goal time, and turn on Goal time. The first run offers the same choice in steps of five minutes.
 
-With a goal, the Watch's Start page shows it, and the Live page shows how far ahead or behind your plan you are. The plan shares the goal across the sixteen runs and stations. You can change the target of any one station under Settings → Pacing cues.
+With a goal, the Watch's Start page shows it, and the Live page shows how far ahead or behind your plan you are. The plan shares the goal across the sixteen runs and stations the way your last full race on the Watch in that format went, or in a typical way until there is one. You can change the target of any one station under Settings → Pacing cues.
 
 QUESTION: What are pacing cues?
 Link: formats-goals-and-pacing.html#what-are-pacing-cues
@@ -224,7 +229,7 @@ Before the start, either:
 - On the Watch, tap Filed as on the Start page and choose Race or Simulation.
 - On the iPhone, open the Next race sheet and choose File the next recording as, or set it in Settings → Race → File next recording as.
 
-If you set a race day, a recording made that day is filed as a race for you.
+The choice is for one recording. Once a race is saved it goes back to Simulation. If you set a race day, a recording made that day is filed as a race for you.
 
 After the race, open it, press Edit, and choose File as Race or File as Simulation. Each row in History says Race or Sim. When you have both kinds, a menu in the History header filters All, Races and Simulations.
 
@@ -309,7 +314,7 @@ When your result gives the transition time only as one sum, the strip shares it 
 QUESTION: How do I delete a race?
 Link: results-records-and-corrections.html#how-do-i-delete-a-race
 
-On Races, swipe the race, the card at the top or a row in History, and press Delete. Then confirm with Delete race. This removes the race and its wrist-movement recording, and cannot be undone. With iCloud on, the race is removed from your other iPhones too.
+On Races, swipe the race, the card at the top or a row in History, and press Delete. Then confirm with Delete race. This removes the race and its wrist-movement recording, and cannot be undone. With iCloud on, the race is removed from your other iPhones too. With sync turned off, it is removed there when you turn sync on again. The Watch keeps its own copy of a race, including heart rate, until you delete Roxxer from the Watch.
 
 Deleting a race does not delete the workout the Watch saved in Apple Health. Remove that in the Health app.
 
@@ -432,6 +437,7 @@ Indoors there is no GPS. Pace is the Watch's estimate from your arm swing and st
 QUESTION: Why is there no heart rate?
 Link: when-something-goes-wrong.html#why-is-there-no-heart-rate
 
+- If the Watch says No Health workout or Health workout stopped, another app may have taken the workout over. The race is still timed. Keep your wrist up, because the Watch may pause Roxxer with the wrist down.
 - Heart rate needs Health allowed on the Watch. Without it the race is still timed, and the Start page says No heart rate: Health is off.
 - The Watch needs to be worn snug against your skin.
 - The Heart rate chart shows only when the race has heart rate.
@@ -444,9 +450,9 @@ Link: when-something-goes-wrong.html#what-if-i-said-no-to-a-permission
 Roxxer still works. The race starts at once, and the Start page says in one line what is missing:
 
 - Without Health, the race is timed with no heart rate and is not saved to Health.
-- Without Motion, the Watch cannot count your steps, so there is no pace and it has less to find a station by. Count on your own double-taps.
+- Without Motion, the Watch cannot count your steps, so there is no pace and it may not find a station at all. Count on your own double-taps. The Watch may ask about motion twice, and a no to either one counts as off.
 
-To change an answer, open the Health app on your iPhone and go to Sharing → Apps → Roxxer, and use the Watch's Settings for Motion. On the iPhone, Settings shows Allow beside Apple Health if you have not been asked yet.
+If you pressed Skip for now on the Watch, tap that line on the Start page to be asked again. To change an answer, open the Health app on your iPhone and go to Sharing → Apps → Roxxer, and use the Watch's Settings for Motion. On the iPhone, Settings shows Allow beside Apple Health if you have not been asked yet.
 
 
 Roxxer is independent and is not affiliated with or endorsed by HYROX.
