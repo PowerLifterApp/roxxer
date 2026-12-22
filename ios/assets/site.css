@@ -93,6 +93,7 @@ strong { font-weight: 650; }
 
 /* Help home */
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; align-items: center; padding: 48px 0 46px; }
+.hero-text { position: relative; z-index: 1; }
 .hero .lead { margin-bottom: 26px; }
 .field { display: flex; align-items: center; gap: 11px; height: 60px; max-width: 640px; padding: 0 20px; background: var(--card); border: 1px solid var(--line); border-radius: 99px; box-shadow: var(--shadow); color: var(--muted); }
 .field:focus-within { border-color: var(--focus); box-shadow: 0 0 0 4px color-mix(in srgb, var(--focus) 22%, transparent); }
@@ -404,11 +405,13 @@ footer.site .fine { margin: 0; font-size: .875rem; }
 }
 
 @media (max-width: 960px) {
-  .doc { grid-template-columns: minmax(0, 1fr); }
-  .side { display: none; }
+  .doc { grid-template-columns: 200px minmax(0, 1fr); gap: 28px; }
   .hero { grid-template-columns: minmax(0, 1fr) 296px; gap: 26px; }
 }
 @media (max-width: 860px) {
+  .doc { grid-template-columns: minmax(0, 1fr); }
+  .doc article { max-width: none; }
+  .side { display: none; }
   .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .topics > li:nth-child(n) { grid-column: span 1; }
   .mini { flex-basis: 40%; }
