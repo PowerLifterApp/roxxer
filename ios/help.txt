@@ -339,7 +339,7 @@ Open the race, press Edit, and choose Add official result. Choose one way:
 - Paste the text: copy the splits from the result page.
 - Type them in: the runs, the stations and the transition time, or only the total. The total alone is enough.
 
-You check every time on Check the times before it is saved. A time that cannot be read is left empty and never guessed. Your recording is never changed. The race page then shows both side by side.
+You check every time on Check the times before it is saved. A time that cannot be read is left empty and never guessed. Your recording is never changed. The race stays one race in your history, and its page shows both side by side under Recorded and official.
 
 Roxxer never fetches results by itself. Open your result on the organiser's site, then bring it here.
 
@@ -356,14 +356,29 @@ If you have the official result of an earlier race, you can add it without a rec
 2. Press Scan, paste or type the times, and check them. The total alone is enough.
 3. Give the race a name, a date, a format and a division, then press Save.
 
-It appears with your other races, with no heart rate.
+It appears with your other races, with no heart rate. It shows the times of the result, with the transitions as one sum.
+
+If you recorded a race that day in the same format and division, Roxxer asks whether the result belongs to it. Choose Add to my recording and it stays one race.
 
 QUESTION: Why do the official splits differ from mine?
 Link: results-records-and-corrections.html#why-do-the-official-splits-differ-from-mine
 
 Roxxer times a station from the moment you stop running at it until your first running step away. Official results count the way to and from each station apart, as transition time, so official runs are shorter and the stations are different. Jogging through a transition counts as run in Roxxer.
 
-When your result gives the transition time only as one sum, the strip shares it out evenly and says so. Compare the totals, and use the splits to see where the time went.
+So Roxxer does not call a run faster or slower than the official one. It compares what is fair: the totals, the stations, and Runs + transitions, which counts the same time on both.
+
+QUESTION: Where did my transition time go?
+Link: results-records-and-corrections.html#where-did-my-transition-time-go
+
+An official result gives your transition time as one sum. With a recording beside it, Roxxer can tell about how much was in each run: your recorded run holds the way to and from the stations, and the official run does not. The race page shows this under Where your transition time went.
+
+- A time with ~ is an estimate, usually good to some seconds.
+- A time without it was measured by your own taps. See "How do I time my transitions?".
+- The estimates may not add up to the sum in the result. The rest is the small difference between the two clocks.
+
+When the two do not fit, for example when the finish times are more than a minute apart, Roxxer shows no estimates and says why. Worth a look names a change that may have been recorded early or late.
+
+To turn the estimates off, open Settings and turn off Estimate transitions per run.
 
 QUESTION: How do I delete a race?
 Link: results-records-and-corrections.html#how-do-i-delete-a-race

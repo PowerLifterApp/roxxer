@@ -3,84 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="no-referrer">
 <title>Results, records and corrections · Roxxer Help</title>
 <meta name="description" content="Reading a race, fixing a split, and comparing it with your best.">
 <link rel="canonical" href="https://powerlifterapp.github.io/roxxer/ios/results-records-and-corrections.html">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="reading">
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site">
 <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 <div class="wrap bar">
-<a class="brand" href="index.html">Roxxer</a>
+<a class="brand" href="index.html"><img src="assets/icon.svg" width="32" height="32" alt="">Roxxer</a><small>iPhone</small>
 <nav aria-label="Main"><ul>
+<li><a href="why.html">Why</a></li>
 <li><a href="index.html" aria-current="page">Help</a></li>
-<li><a href="why.html">Why Roxxer</a></li>
-<li><a href="privacy.html">Privacy</a></li>
 </ul></nav>
 </div>
 </header>
 <main id="main" tabindex="-1" class="wrap">
+<div class="doc">
+<nav class="side" aria-label="Topics"><ul><li><a href="index.html">Help home</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="the-watch-in-a-race.html">The Watch in a race</a></li><li><a href="auto-detection.html">Auto-detection</a></li><li><a href="formats-goals-and-pacing.html">Formats, goals and pacing</a></li><li><a href="race-or-simulation-and-the-unlock.html">Race or simulation, and the unlock</a></li><li><a href="results-records-and-corrections.html" aria-current="page">Results, records and corrections</a></li><li><a href="icloud-and-your-data.html">iCloud and your data</a></li><li><a href="privacy-help.html">Privacy</a></li><li><a href="when-something-goes-wrong.html">When something goes wrong</a></li></ul></nav>
+<article>
 <p class="crumb"><a href="index.html">&larr; All topics</a></p>
 <h1>Results, records and corrections</h1>
-<p>Reading a race, fixing a split, and comparing it with your best.</p>
-<nav aria-label="Questions on this page"><ol class="contents">
-<li><a href="#what-does-a-race-page-show">What does a race page show?</a></li>
-<li><a href="#how-do-i-correct-a-split">How do I correct a split?</a></li>
-<li><a href="#what-are-race-pr-and-sim-pr">What are Race PR and Sim PR?</a></li>
-<li><a href="#how-do-i-add-my-official-result">How do I add my official result?</a></li>
-<li><a href="#how-do-i-add-a-race-i-did-not-record">How do I add a race I did not record?</a></li>
-<li><a href="#why-do-the-official-splits-differ-from-mine">Why do the official splits differ from mine?</a></li>
-<li><a href="#how-do-i-delete-a-race">How do I delete a race?</a></li>
+<p class="lead">Reading a race, fixing a split, and comparing it with your best.</p>
+<nav aria-label="Questions on this page"><ol class="contents card">
+<li><a href="#what-does-a-race-page-show">What does a race page show?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#how-do-i-correct-a-split">How do I correct a split?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#what-are-race-pr-and-sim-pr">What are Race PR and Sim PR?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#how-do-i-add-my-official-result">How do I add my official result?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#how-do-i-add-a-race-i-did-not-record">How do I add a race I did not record?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#why-do-the-official-splits-differ-from-mine">Why do the official splits differ from mine?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#where-did-my-transition-time-go">Where did my transition time go?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#how-do-i-delete-a-race">How do I delete a race?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
 </ol></nav>
-<section class="q" id="what-does-a-race-page-show">
+<section class="q card" id="what-does-a-race-page-show">
 <h2>What does a race page show?<a class="permalink" href="#what-does-a-race-page-show" aria-label="Link to this question">#</a></h2>
 <p>Open a race from <strong>Races</strong> to see:</p>
 <ul><li>Your name for it, the date, the format and whether it is a race or a simulation.</li><li>The finish time and the race strip: sixteen blocks, blue for a run and orange for a station, sized by time.</li><li>Three tiles: average heart rate, run fade and how you did against your goal.</li><li>A <strong>Runs</strong> chart, a <strong>Stations</strong> chart and a <strong>Heart rate</strong> chart.</li><li>The splits table, and a place for notes.</li></ul>
 <p>Select a block, a chart mark or a table row and that run or station is highlighted everywhere on the page. A bar at the bottom shows its time, the difference from the race it is compared with and how its end was set. The heart rate chart shows only when the race has heart rate. <strong>Edit</strong> lets you rename the race.</p>
 </section>
-<section class="q" id="how-do-i-correct-a-split">
+<section class="q card" id="how-do-i-correct-a-split">
 <h2>How do I correct a split?<a class="permalink" href="#how-do-i-correct-a-split" aria-label="Link to this question">#</a></h2>
 <p>Open the race and select the run or station. Press <strong>Correct</strong> in the bar at the bottom. You can also press <strong>Edit</strong> and choose <strong>Correct a boundary</strong>.</p>
 <p>A sheet shows the two segments around the boundary. If the race has a wrist-movement recording, a chart shows the movement for a minute either side, and you drag the handle. Without one, use the <strong>5 seconds</strong> and <strong>1 second</strong> steppers. Both new split times update as you move. Press <strong>Save</strong> to keep the change, or <strong>Cancel</strong> to leave the boundary as it was.</p>
 <p>Moving a boundary changes only those two splits. The race time stays the same. Roxxer tells you in plain words when a move is not allowed, and leaves the boundary where it was. The correction is marked as edited.</p>
 </section>
-<section class="q" id="what-are-race-pr-and-sim-pr">
+<section class="q card" id="what-are-race-pr-and-sim-pr">
 <h2>What are Race PR and Sim PR?<a class="permalink" href="#what-are-race-pr-and-sim-pr" aria-label="Link to this question">#</a></h2>
 <p>A tag on a recording that beat your best. <strong>Race PR</strong> is for a race and <strong>Sim PR</strong> is for a simulation.</p>
 <ul><li>A race is compared with your earlier races, and a simulation with your earlier simulations. A race page also shows your best other race and your best simulation, each named.</li><li>The comparison is with the same format and division.</li><li>A record can be the whole course, a single station or your fastest kilometre.</li><li>It must be strictly better, by the whole second shown. The first recording of a kind is not a record.</li><li>Records are worked out from your recordings each time, so editing, deleting or refiling a race keeps them true.</li></ul>
 <p>When you first see a record, the card plays a short animation and one tap. Turn it off with <strong>Celebrate records</strong> in <strong>Settings</strong>. A recording more than seven days old when you first see it does not celebrate.</p>
 </section>
-<section class="q" id="how-do-i-add-my-official-result">
+<section class="q card" id="how-do-i-add-my-official-result">
 <h2>How do I add my official result?<a class="permalink" href="#how-do-i-add-my-official-result" aria-label="Link to this question">#</a></h2>
 <p>Open the race, press <strong>Edit</strong>, and choose <strong>Add official result</strong>. Choose one way:</p>
 <ul><li><strong>Scan a screenshot</strong>: Roxxer reads the times on your iPhone. Nothing is uploaded.</li><li><strong>Paste the text</strong>: copy the splits from the result page.</li><li><strong>Type them in</strong>: the runs, the stations and the transition time, or only the total. The total alone is enough.</li></ul>
-<p>You check every time on <strong>Check the times</strong> before it is saved. A time that cannot be read is left empty and never guessed. Your recording is never changed. The race page then shows both side by side.</p>
+<p>You check every time on <strong>Check the times</strong> before it is saved. A time that cannot be read is left empty and never guessed. Your recording is never changed. The race stays one race in your history, and its page shows both side by side under <strong>Recorded and official</strong>.</p>
 <p>Roxxer never fetches results by itself. Open your result on the organiser&#x27;s site, then bring it here.</p>
 <p>The picture may not show the total. Roxxer then adds up the splits, says so, and lets you type the official total instead.</p>
 <p>For one reminder the day after each race, open a race under <strong>Settings → Your races</strong> and turn on <strong>Remind me the day after a race</strong>.</p>
 </section>
-<section class="q" id="how-do-i-add-a-race-i-did-not-record">
+<section class="q card" id="how-do-i-add-a-race-i-did-not-record">
 <h2>How do I add a race I did not record?<a class="permalink" href="#how-do-i-add-a-race-i-did-not-record" aria-label="Link to this question">#</a></h2>
 <p>If you have the official result of an earlier race, you can add it without a recording.</p>
 <ol><li>On <strong>Races</strong>, press the plus button, <strong>Add a past race</strong>.</li><li>Press <strong>Scan, paste or type the times</strong>, and check them. The total alone is enough.</li><li>Give the race a name, a date, a format and a division, then press <strong>Save</strong>.</li></ol>
-<p>It appears with your other races, with no heart rate.</p>
+<p>It appears with your other races, with no heart rate. It shows the times of the result, with the transitions as one sum.</p>
+<p>If you recorded a race that day in the same format and division, Roxxer asks whether the result belongs to it. Choose <strong>Add to my recording</strong> and it stays one race.</p>
 </section>
-<section class="q" id="why-do-the-official-splits-differ-from-mine">
+<section class="q card" id="why-do-the-official-splits-differ-from-mine">
 <h2>Why do the official splits differ from mine?<a class="permalink" href="#why-do-the-official-splits-differ-from-mine" aria-label="Link to this question">#</a></h2>
 <p>Roxxer times a station from the moment you stop running at it until your first running step away. Official results count the way to and from each station apart, as transition time, so official runs are shorter and the stations are different. Jogging through a transition counts as run in Roxxer.</p>
-<p>When your result gives the transition time only as one sum, the strip shares it out evenly and says so. Compare the totals, and use the splits to see where the time went.</p>
+<p>So Roxxer does not call a run faster or slower than the official one. It compares what is fair: the totals, the stations, and <strong>Runs + transitions</strong>, which counts the same time on both.</p>
 </section>
-<section class="q" id="how-do-i-delete-a-race">
+<section class="q card" id="where-did-my-transition-time-go">
+<h2>Where did my transition time go?<a class="permalink" href="#where-did-my-transition-time-go" aria-label="Link to this question">#</a></h2>
+<p>An official result gives your transition time as one sum. With a recording beside it, Roxxer can tell about how much was in each run: your recorded run holds the way to and from the stations, and the official run does not. The race page shows this under <strong>Where your transition time went</strong>.</p>
+<ul><li>A time with <strong>~</strong> is an estimate, usually good to some seconds.</li><li>A time without it was measured by your own taps. See &quot;How do I time my transitions?&quot;.</li><li>The estimates may not add up to the sum in the result. The rest is the small difference between the two clocks.</li></ul>
+<p>When the two do not fit, for example when the finish times are more than a minute apart, Roxxer shows no estimates and says why. <strong>Worth a look</strong> names a change that may have been recorded early or late.</p>
+<p>To turn the estimates off, open <strong>Settings</strong> and turn off <strong>Estimate transitions per run</strong>.</p>
+</section>
+<section class="q card" id="how-do-i-delete-a-race">
 <h2>How do I delete a race?<a class="permalink" href="#how-do-i-delete-a-race" aria-label="Link to this question">#</a></h2>
 <p>On <strong>Races</strong>, swipe the race, the card at the top or a row in <strong>History</strong>, and press <strong>Delete</strong>. Then confirm with <strong>Delete race</strong>. This removes the race and its wrist-movement recording, and cannot be undone. With iCloud on, the race is removed from your other iPhones too. With sync turned off, it is removed there when you turn sync on again. The Watch keeps its own copy of a race, including heart rate, until you delete Roxxer from the Watch.</p>
 <p>Deleting a race does not delete the workout the Watch saved in Apple Health. Remove that in the Health app.</p>
 </section>
-<p class="small">Still stuck? <a href="mailto:powerlifterapp@mail.grokbot.com?subject=Roxxer%20Help%20%28iPhone%29">Email us</a>. Keep &ldquo;Roxxer Help (iPhone)&rdquo; in the subject.</p>
+<nav class="pager" aria-label="More topics"><a class="card prev" href="race-or-simulation-and-the-unlock.html"><small>Previous</small><b>Race or simulation, and the unlock</b></a><a class="card next" href="icloud-and-your-data.html"><small>Next</small><b>iCloud and your data</b></a></nav>
+<section class="contact card"><div><h2>Still stuck?</h2><p>Email us. Keep &ldquo;Roxxer Help (iPhone)&rdquo; in the subject.</p></div><div class="act"><a class="btn" href="mailto:powerlifterapp@mail.grokbot.com?subject=Roxxer%20Help%20%28iPhone%29"><svg class="g" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5.5 5.5h13A2.5 2.5 0 0 1 21 8v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16V8a2.5 2.5 0 0 1 2.5-2.5zM3.5 7.5l8.5 6 8.5-6"/></svg>Email us</a><span>powerlifterapp@mail.grokbot.com</span></div></section>
+</article>
+</div>
 </main>
 <footer class="site">
 <div class="wrap">

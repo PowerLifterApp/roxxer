@@ -98,6 +98,20 @@
     box.addEventListener('input', show);
     box.addEventListener('keydown', function (event) {
       if (event.key === 'Escape') { box.value = ''; show(); }
+      var first = list.querySelector('a');
+      if (event.key === 'Enter' && first) first.click();
+    });
+    document.addEventListener('keydown', function (event) {
+      var at = document.activeElement;
+      if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey || (at && at.tagName === 'INPUT')) return;
+      event.preventDefault();
+      box.focus();
+    });
+    holder.addEventListener('click', function (event) {
+      var words = event.target.getAttribute('data-try');
+      if (!words) return;
+      box.value = words;  // no focus: on a phone the keyboard would cover the answers
+      show();
     });
     show();
   }

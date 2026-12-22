@@ -3,74 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="no-referrer">
 <title>iCloud and your data · Roxxer Help</title>
 <meta name="description" content="Where your races live, and how to get them out and back in.">
 <link rel="canonical" href="https://powerlifterapp.github.io/roxxer/ios/icloud-and-your-data.html">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="reading">
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site">
 <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 <div class="wrap bar">
-<a class="brand" href="index.html">Roxxer</a>
+<a class="brand" href="index.html"><img src="assets/icon.svg" width="32" height="32" alt="">Roxxer</a><small>iPhone</small>
 <nav aria-label="Main"><ul>
+<li><a href="why.html">Why</a></li>
 <li><a href="index.html" aria-current="page">Help</a></li>
-<li><a href="why.html">Why Roxxer</a></li>
-<li><a href="privacy.html">Privacy</a></li>
 </ul></nav>
 </div>
 </header>
 <main id="main" tabindex="-1" class="wrap">
+<div class="doc">
+<nav class="side" aria-label="Topics"><ul><li><a href="index.html">Help home</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="the-watch-in-a-race.html">The Watch in a race</a></li><li><a href="auto-detection.html">Auto-detection</a></li><li><a href="formats-goals-and-pacing.html">Formats, goals and pacing</a></li><li><a href="race-or-simulation-and-the-unlock.html">Race or simulation, and the unlock</a></li><li><a href="results-records-and-corrections.html">Results, records and corrections</a></li><li><a href="icloud-and-your-data.html" aria-current="page">iCloud and your data</a></li><li><a href="privacy-help.html">Privacy</a></li><li><a href="when-something-goes-wrong.html">When something goes wrong</a></li></ul></nav>
+<article>
 <p class="crumb"><a href="index.html">&larr; All topics</a></p>
 <h1>iCloud and your data</h1>
-<p>Where your races live, and how to get them out and back in.</p>
-<nav aria-label="Questions on this page"><ol class="contents">
-<li><a href="#does-roxxer-sync-with-icloud">Does Roxxer sync with iCloud?</a></li>
-<li><a href="#are-my-wrist-movement-recordings-uploaded">Are my wrist-movement recordings uploaded?</a></li>
-<li><a href="#how-do-i-export-my-races">How do I export my races?</a></li>
-<li><a href="#how-do-i-back-up-and-restore-my-races">How do I back up and restore my races?</a></li>
-<li><a href="#how-do-i-bring-in-races-from-another-app">How do I bring in races from another app?</a></li>
-<li><a href="#what-does-roxxer-do-with-apple-health">What does Roxxer do with Apple Health?</a></li>
+<p class="lead">Where your races live, and how to get them out and back in.</p>
+<nav aria-label="Questions on this page"><ol class="contents card">
+<li><a href="#does-roxxer-sync-with-icloud">Does Roxxer sync with iCloud?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#are-my-wrist-movement-recordings-uploaded">Are my wrist-movement recordings uploaded?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#how-do-i-export-my-races">How do I export my races?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#how-do-i-back-up-and-restore-my-races">How do I back up and restore my races?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#how-do-i-bring-in-races-from-another-app">How do I bring in races from another app?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
+<li><a href="#what-does-roxxer-do-with-apple-health">What does Roxxer do with Apple Health?<svg class="g" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></li>
 </ol></nav>
-<section class="q" id="does-roxxer-sync-with-icloud">
+<section class="q card" id="does-roxxer-sync-with-icloud">
 <h2>Does Roxxer sync with iCloud?<a class="permalink" href="#does-roxxer-sync-with-icloud" aria-label="Link to this question">#</a></h2>
 <p>Yes, on the iPhone. When your iPhone is signed into iCloud, your races and settings sync through your own private iCloud database. Only your Apple Account can read them. We cannot. There is no Roxxer account and no Roxxer server.</p>
 <ul><li>The Watch does not sync with iCloud itself. It sends each finished race to your iPhone, and the iPhone syncs it.</li><li><strong>Settings → iCloud</strong> shows how it stands and has a switch to turn it off on that iPhone.</li><li>If iCloud is full, races stay on the iPhone, and that page says so.</li><li>If you sign into a different Apple Account, Roxxer stops and asks before it sends anything to the new one.</li><li>The unlock is not in iCloud. It comes from your Apple Account.</li></ul>
 </section>
-<section class="q" id="are-my-wrist-movement-recordings-uploaded">
+<section class="q card" id="are-my-wrist-movement-recordings-uploaded">
 <h2>Are my wrist-movement recordings uploaded?<a class="permalink" href="#are-my-wrist-movement-recordings-uploaded" aria-label="Link to this question">#</a></h2>
 <p>No. A wrist-movement recording is never uploaded to iCloud or anywhere else, and it is left out of your iPhone&#x27;s own backup. It is a personal file.</p>
 <p>It stays on the Watch until it has reached your iPhone, then it stays on the iPhone until you delete it or share it. It is not in an export or a backup. In <strong>Settings → Recording</strong>, <strong>Record wrist movement</strong> turns recording on or off. It is on until you turn it off. <strong>Recordings</strong> lists them. Press the share button on one to send it somewhere yourself, and swipe to delete it.</p>
 </section>
-<section class="q" id="how-do-i-export-my-races">
+<section class="q card" id="how-do-i-export-my-races">
 <h2>How do I export my races?<a class="permalink" href="#how-do-i-export-my-races" aria-label="Link to this question">#</a></h2>
 <p>Open <strong>Settings → Your data</strong>. Under <strong>Export</strong>:</p>
 <ul><li><strong>Spreadsheet (CSV)</strong> shares two files: one row for each race, and one row for each run or station.</li><li><strong>Backup (JSON)</strong> shares one file holding everything as Roxxer keeps it.</li></ul>
 <p>Nothing leaves your iPhone unless you send the file somewhere. Wrist-movement recordings are not in an export. If some saved files cannot be read by this version, the page says how many are left out.</p>
 </section>
-<section class="q" id="how-do-i-back-up-and-restore-my-races">
+<section class="q card" id="how-do-i-back-up-and-restore-my-races">
 <h2>How do I back up and restore my races?<a class="permalink" href="#how-do-i-back-up-and-restore-my-races" aria-label="Link to this question">#</a></h2>
 <p>Keep the <strong>Backup (JSON)</strong> file somewhere safe. To put it back, open <strong>Settings → Your data</strong> and choose <strong>A Roxxer backup</strong> under <strong>Import</strong>.</p>
 <p>A race that is already here is skipped, unless the file&#x27;s copy was edited later, and then it is updated. Your settings come back too. A file from a newer version of Roxxer is refused, with a reason.</p>
 </section>
-<section class="q" id="how-do-i-bring-in-races-from-another-app">
+<section class="q card" id="how-do-i-bring-in-races-from-another-app">
 <h2>How do I bring in races from another app?<a class="permalink" href="#how-do-i-bring-in-races-from-another-app" aria-label="Link to this question">#</a></h2>
 <p>An AI chat can turn another app&#x27;s export, or a screenshot of your results, into a file Roxxer reads.</p>
 <ol><li>Open <strong>Settings → Your data → From another app</strong> and press <strong>Copy prompt</strong>.</li><li>Paste it into an AI chat, and add your old export or screenshots.</li><li>Save the file it gives you, then press <strong>Import file</strong> in Roxxer.</li></ol>
 <p>Roxxer shows every race before it is added, and marks it <strong>Imported</strong>. An imported race has no heart rate. If one date or time cannot be read, the whole file is refused, so nothing arrives half right.</p>
 <p>What you give an AI chat goes to the company that runs it, and not to Roxxer.</p>
 </section>
-<section class="q" id="what-does-roxxer-do-with-apple-health">
+<section class="q card" id="what-does-roxxer-do-with-apple-health">
 <h2>What does Roxxer do with Apple Health?<a class="permalink" href="#what-does-roxxer-do-with-apple-health" aria-label="Link to this question">#</a></h2>
 <p>On the Watch, a race is recorded as one workout in Apple Health, as a Cross Training workout indoors, with your heart rate and active energy. Each split is marked inside the workout. The summary says <strong>Saved to Health</strong> only when Health has it, and <strong>Not saved to Health</strong> if not.</p>
 <p>Roxxer reads your heart rate on the Watch during the race to show it live and to chart it afterwards. It asks for Health on the iPhone in the first run, and on the Watch the first time it opens, and never when you press Start. It never uses Health data for ads and never sends it to us.</p>
 <p>Change access in the Health app: <strong>Sharing → Apps → Roxxer</strong>.</p>
 </section>
-<p class="small">Still stuck? <a href="mailto:powerlifterapp@mail.grokbot.com?subject=Roxxer%20Help%20%28iPhone%29">Email us</a>. Keep &ldquo;Roxxer Help (iPhone)&rdquo; in the subject.</p>
+<nav class="pager" aria-label="More topics"><a class="card prev" href="results-records-and-corrections.html"><small>Previous</small><b>Results, records and corrections</b></a><a class="card next" href="privacy-help.html"><small>Next</small><b>Privacy</b></a></nav>
+<section class="contact card"><div><h2>Still stuck?</h2><p>Email us. Keep &ldquo;Roxxer Help (iPhone)&rdquo; in the subject.</p></div><div class="act"><a class="btn" href="mailto:powerlifterapp@mail.grokbot.com?subject=Roxxer%20Help%20%28iPhone%29"><svg class="g" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5.5 5.5h13A2.5 2.5 0 0 1 21 8v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16V8a2.5 2.5 0 0 1 2.5-2.5zM3.5 7.5l8.5 6 8.5-6"/></svg>Email us</a><span>powerlifterapp@mail.grokbot.com</span></div></section>
+</article>
+</div>
 </main>
 <footer class="site">
 <div class="wrap">
