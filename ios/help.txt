@@ -193,11 +193,11 @@ Link: formats-goals-and-pacing.html#what-are-singles-doubles-and-relay
 QUESTION: How do I choose my format and division?
 Link: formats-goals-and-pacing.html#how-do-i-choose-my-format-and-division
 
-There is one setup for training, and each race you add has its own. See "How do I add the races I have coming up?".
+Each race you add has its own, and a simulation for that race uses them too. See "How do I add the races I have coming up?" and "How do I record a simulation for a race?".
 
-On the iPhone, open Settings and look under Training to change Format, Division and, for Relay, Relay member. The same choices are in the Race setup sheet, which opens from the bar at the bottom of Races.
+For a recording that is not for one of your races, open the Race setup sheet on the iPhone, from the bar at the bottom of Races. Under Next recording, tap Without a race and set Format, Division and, for Relay, Relay member. With no races added, they are on the sheet itself. Roxxer remembers them for the next time.
 
-On the Watch, tap the line under the app name, for example Singles · Open Men. Race setup lists Singles, Doubles and the four Relay leg members. When the Watch shows one of your races, the change is for that race.
+On the Watch, tap the line under the app name, for example Singles · Open Men. Race setup lists Singles, Doubles and the four Relay leg members. When the Watch is set to record one of your races, the change is for that race. When it is set to a simulation for a race, the race stays as it is and the simulation becomes Something else.
 
 The divisions depend on the format:
 
@@ -216,16 +216,16 @@ Link: formats-goals-and-pacing.html#how-do-i-add-the-races-i-have-coming-up
 2. Press Add a race.
 3. Give it a name and a date, and choose its format, division and goal time. Then press Add.
 
-Add as many as you like. Each has its own category, goal and day, and your training setup stays as it is.
+Add as many as you like. Each has its own category, goal and day.
 
-On the day, the Watch opens with that race and files the recording as a race. With two races on one day, the second comes up once the first is recorded in full. A race you ended early stays up, so a false start does not use it up. To pick a different one, tap Filed as on the Watch's Start page.
+On the day, the Watch opens with that race and files the recording as a race. With two races on one day, the second comes up once the first is recorded in full. A race you ended early stays up, so a false start does not use it up. To pick a different one, tap Next on the Watch's Start page.
 
 Tap a race to change it. Recorded turns on by itself once the Watch has saved the whole race. Delete race there removes only the plan, never a recording.
 
 QUESTION: How do I set a goal time?
 Link: formats-goals-and-pacing.html#how-do-i-set-a-goal-time
 
-A goal belongs to a race. Open the race under Settings → Your races and set Goal time. For training, set Goal time under Training in Settings. The first run offers the training goal in steps of five minutes.
+A goal belongs to a race. Open the race under Settings → Your races and set Goal time. A simulation for that race uses the same goal. For any other recording, open the Race setup sheet and set Goal time under Next recording, or under Without a race there. The first run offers that goal in steps of five minutes.
 
 A race keeps the goal it was recorded with, so a later change does not touch it.
 
@@ -267,12 +267,21 @@ Link: race-or-simulation-and-the-unlock.html#how-do-i-file-a-recording-as-a-race
 
 Before the start, either:
 
-- On the Watch, tap Filed as on the Start page and choose Simulation, one of your races, or Another race. With no races added, the choice is Race or Simulation.
-- On the iPhone, open the Race setup sheet from the bar at the bottom of Races and choose File the next recording as, or set File next recording as in Settings.
+- On the Watch, tap Next on the Start page. Under Race, choose one of your races or Another race. With no races added, the choice is Race.
+- On the iPhone, open the Race setup sheet from the bar at the bottom of Races, tap the line under Next recording, and choose the same way.
 
-The choice is for one recording. Once a race is saved it goes back to Simulation. On the day of a race you added, a recording is filed as that race for you.
+A choice of a race is for one recording. Once a race is saved, the Watch goes back to a simulation. On the day of a race you added, a recording is filed as that race for you.
 
 After the race, open it, press Edit, and choose File as Race or File as Simulation. Each row in History says Race or Sim. When you have both kinds, a menu in the History header filters All, Races and Simulations.
+
+QUESTION: How do I record a simulation for a race?
+Link: race-or-simulation-and-the-unlock.html#how-do-i-record-a-simulation-for-a-race
+
+Add the race first, under Settings → Your races. The Watch then opens with a simulation for your next race. It uses that race's format, division and goal.
+
+If you train for more than one race, choose which one a simulation is for. On the Watch, tap Next on the Start page. On the iPhone, open the Race setup sheet from the bar at the bottom of Races and tap the line under Next recording. Your choice stays until you change it or that race is over. On the day of a race, a choice you make on the Watch is for one recording.
+
+The recording is filed as a simulation, and the race stays in your list as not recorded.
 
 QUESTION: How do I unlock recording on the Watch?
 Link: race-or-simulation-and-the-unlock.html#how-do-i-unlock-recording-on-the-watch
@@ -302,8 +311,8 @@ Open a race from Races to see:
 
 - Your name for it, the date, the format and whether it is a race or a simulation.
 - The finish time and the race strip: sixteen blocks, blue for a run and orange for a station, sized by time.
-- Three tiles: average heart rate, run fade and how you did against your goal.
-- A Runs chart, a Stations chart and a Heart rate chart.
+- Two tiles: average heart rate and how you did against your goal.
+- A Runs chart, a Stations chart and a Heart rate chart. Under the runs is your run fade: how much slower or faster your last run was than your first.
 - The splits table, and a place for notes.
 
 Select a block, a chart mark or a table row and that run or station is highlighted everywhere on the page. A bar at the bottom shows its time, the difference from the race it is compared with and how its end was set. The heart rate chart shows only when the race has heart rate. Edit lets you rename the race.
