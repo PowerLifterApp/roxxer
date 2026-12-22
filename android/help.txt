@@ -170,7 +170,7 @@ It keeps watching. If it becomes sure, it moves on by itself and the bar changes
 QUESTION: How well does auto-detection work?
 Link: auto-detection.html#how-well-does-auto-detection-work
 
-Roxxer has only been tested on made-up movement so far, and never on a real Wear OS watch, so it does not say how well auto-detection works on a real wrist, and neither should you rely on it. That is why a double-tap always moves on.
+Roxxer has only been tested on made-up movement so far, and never on a real Wear OS watch, so it makes no claim about how well auto-detection works on a real wrist, and you should not rely on it. That is why a double-tap always moves on.
 
 Shadow lets you see how it does without trusting it. Race in Shadow, tap at every boundary as usual, and the summary compares what the watch would have done with what you tapped. With Record wrist movement on, the movement is kept so it can be looked at later. See "Are my wrist-movement recordings uploaded?".
 
@@ -244,7 +244,7 @@ Link: formats-goals-and-pacing.html#what-is-the-big-number-on-the-run-page
 
 The run page shows three numbers: pace now, the average pace for the run, and the time in the run. One is big, and the other two sit under it. Pick which in Settings → Big number on runs, or on the watch under Race setup → Big number on runs. The choices are Pace, Average and Time. A station always shows its time.
 
-Pace is indoors an estimate. See "Why is there no pace indoors?".
+Indoors, pace is an estimate. See "Why is there no pace indoors?".
 
 
 TOPIC: Race or simulation, and the unlock

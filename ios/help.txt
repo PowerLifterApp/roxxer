@@ -175,7 +175,7 @@ It keeps watching. If it becomes sure, it moves on by itself and the bar changes
 QUESTION: How well does auto-detection work?
 Link: auto-detection.html#how-well-does-auto-detection-work
 
-Roxxer has only been tested on made-up movement so far, so it does not say how well auto-detection works on a real wrist, and neither should you rely on it. That is why a double-tap always moves on.
+Roxxer has only been tested on made-up movement so far, so it makes no claim about how well auto-detection works on a real wrist, and you should not rely on it. That is why a double-tap always moves on.
 
 Shadow lets you see how it does without trusting it. Race in Shadow, tap at every boundary as usual, and the summary compares what the Watch would have done with what you tapped. With Record wrist movement on, the movement is kept so it can be looked at later. See "Are my wrist-movement recordings uploaded?".
 
@@ -249,7 +249,7 @@ Link: formats-goals-and-pacing.html#what-is-the-big-number-on-the-run-page
 
 The run page shows three numbers: pace now, the average pace for the run, and the time in the run. One is big, and the other two sit under it. Pick which in Settings → Big number on runs, or on the Watch under Race setup → Big number on runs. The choices are Pace, Average and Time. A station always shows its time.
 
-Pace is indoors an estimate. See "Why is there no pace indoors?".
+Indoors, pace is an estimate. See "Why is there no pace indoors?".
 
 
 TOPIC: Race or simulation, and the unlock
@@ -466,7 +466,7 @@ What Roxxer does and does not do with your data.
 QUESTION: What data does Roxxer collect?
 Link: privacy-help.html#what-data-does-roxxer-collect
 
-None. Roxxer has no account, no ads, no analytics and no tracking, and no server of its own. Your races stay on your iPhone and Watch, and in your own private iCloud when you are signed in. Apart from Apple's own services, iCloud and the App Store, the app talks to nothing on the internet, and it never looks up your results for you. The full policy is in the Privacy Policy.
+None. Roxxer has no account, no ads, no analytics and no tracking, and no server of its own. Your races stay on your iPhone and Watch, and in your own private iCloud when you are signed in. Apart from Apple's own services, iCloud and the App Store, the app talks to nothing on the internet, and it never looks up your results for you. The Privacy Policy has the details.
 
 QUESTION: Why does Roxxer ask for Health, Motion and notifications?
 Link: privacy-help.html#why-does-roxxer-ask-for-health-motion-and-notifications
