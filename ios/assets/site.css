@@ -1,0 +1,102 @@
+/* Roxxer support site. One stylesheet, no web fonts, no images, no third-party request. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1a1c20;
+  --muted: #5a606a;
+  --line: #d8dbe0;
+  --card: #f4f5f7;
+  --link: #0060df;
+  --run: #0a84ff;
+  --station: #ff9f0a;
+  --focus: #0a84ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101114;
+    --fg: #eceef1;
+    --muted: #a3a9b3;
+    --line: #2b2f36;
+    --card: #181a1f;
+    --link: #5eb0ff;
+    --focus: #5eb0ff;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+.wrap { max-width: 42rem; margin: 0 auto; padding: 0 1rem; }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+main:focus { outline: none; }
+code { font: 0.9em ui-monospace, Menlo, Consolas, monospace; background: var(--card); padding: 0.1em 0.3em; border-radius: 3px; }
+
+.skip {
+  position: absolute; left: 0.5rem; top: -4rem; z-index: 10;
+  background: var(--bg); color: var(--fg); border: 2px solid var(--focus);
+  padding: 0.5rem 0.75rem; border-radius: 4px;
+}
+.skip:focus { top: 0.5rem; }
+
+/* The only decoration: 16 blocks, runs blue and stations orange, as in the race. */
+.strip { display: flex; gap: 2px; height: 6px; }
+.strip span { flex: 1; background: var(--run); }
+.strip span:nth-child(even) { background: var(--station); }
+
+header.site .bar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; padding-top: 0.9rem; padding-bottom: 0.5rem; }
+.brand { font-weight: 700; font-size: 1.25rem; color: var(--fg); text-decoration: none; }
+nav ul, .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
+header.site nav a, .links a { display: inline-block; padding: 0.4rem 0; }
+nav a[aria-current="page"] { color: var(--fg); font-weight: 600; text-decoration: none; }
+
+main { padding-top: 1rem; padding-bottom: 2.5rem; min-height: 60vh; }
+h1 { font-size: 1.75rem; line-height: 1.2; margin: 1rem 0 0.5rem; }
+h2 { font-size: 1.3rem; line-height: 1.25; margin: 2rem 0 0.5rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.4rem; }
+p, ul, ol { margin: 0.6rem 0; }
+li { margin: 0.25rem 0; }
+.lead { color: var(--muted); font-size: 1.05rem; }
+.small, .fine { color: var(--muted); font-size: 0.9rem; }
+
+[role="search"] { margin: 1.25rem 0; }
+[role="search"] label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
+input[type="search"] {
+  width: 100%; font: inherit; color: var(--fg); background: var(--card);
+  border: 1px solid var(--line); border-radius: 8px; padding: 0.7rem 0.8rem;
+}
+.results { list-style: none; padding: 0; margin: 0.5rem 0; }
+.results li { border-top: 1px solid var(--line); margin: 0; padding: 0.6rem 0; }
+.results a { font-weight: 600; }
+.where { display: block; color: var(--muted); font-size: 0.9rem; }
+
+.cards { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.card { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 0.9rem 1rem; margin: 0; }
+.card h2 { font-size: 1.1rem; margin: 0 0 0.3rem; }
+.card h2 a { color: var(--fg); text-decoration: none; }
+.card h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+.card h2 a:focus-visible { outline: none; }
+.card h2 a:focus-visible::after { outline: 3px solid var(--focus); outline-offset: 2px; }
+.card:hover { border-color: var(--link); }
+.card p { margin: 0.2rem 0; color: var(--muted); font-size: 0.95rem; }
+
+.contents { padding-left: 1.2rem; }
+section.q { border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: 0.25rem; }
+section.q h2 { margin-top: 0.8rem; }
+.permalink { margin-left: 0.4rem; text-decoration: none; color: var(--muted); font-weight: 400; }
+.permalink:hover, .permalink:focus-visible { color: var(--link); }
+.crumb { margin: 0.5rem 0 0; font-size: 0.95rem; }
+
+footer.site { border-top: 1px solid var(--line); padding: 1rem 0 2rem; }
+footer.site .fine { margin: 0.5rem 0 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://powerlifterapp.github.io/roxxer/sitemap.xml

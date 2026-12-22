@@ -1,0 +1,85 @@
+Why Roxxer
+==========
+
+Sixteen splits. One glance. Roxxer times every run and every station of a hybrid fitness race from your Apple Watch, and keeps every race on your iPhone to look back on and beat.
+
+The iPhone app is free. Practice on the Watch is free. Recording a race on the Watch is one purchase, once.
+
+FROM YOUR WRIST
+
+Eight 1 km runs and eight stations, timed without a button to find.
+
+- One clock for the race, and one for the run or station you are in. Your race total and how far ahead or behind your goal you are, and what comes next.
+- A double-tap on the screen moves on, and a triple-tap undoes it. A single tap does nothing, so sweat and a sleeve cannot change your race.
+- Start at once, or count down to your wave time.
+- A race needs no phone and no signal. The Watch keeps the race, and sends it to your iPhone when you finish.
+- When you allow Health, your race is saved there as one workout, with your heart rate.
+
+THE WATCH CAN HELP
+
+A double-tap always moves on. With Assist on, the Watch moves on by itself when it is sure.
+
+- Every automatic move can be undone, and you can always move on yourself.
+- Four pulses tell you it moved, so you do not have to look.
+- Off, Shadow and Assist: you choose how much to trust it. Shadow only watches, so you can see what it would have done.
+- Auto-detection has only been tested on made-up movement so far, and Roxxer does not say how well it works on a real wrist.
+
+LOOK BACK, THEN BEAT IT
+
+- The race strip: sixteen blocks, blue for runs and orange for stations, sized by time.
+- Charts for your runs, your stations and your heart rate, and a table of every split.
+- Move a boundary if a split is off. Your race time stays the same.
+- Race PR and Sim PR: records for the whole course, each station and your fastest kilometre, kept apart for races and simulations.
+
+YOUR OFFICIAL RESULT, BESIDE YOUR OWN
+
+- Bring in your official result by scanning a screenshot, pasting the text or typing the times. It is read on your iPhone.
+- Your recording is never changed. The two sit side by side, with the transition time shown apart.
+
+YOUR DATA IS YOURS
+
+- No account. Your races stay on your Apple Watch and your iPhone, and in your own private iCloud. Heart rate is never put in iCloud.
+- Export a spreadsheet or a backup any time.
+- Bring races in from another app with an AI chat and a prompt Roxxer gives you.
+
+TRY IT FIRST
+
+Practice on the Watch is free. Try a handoff from a run into any of the eight stations, or run a practice race of the whole course in about two minutes. Nothing is saved.
+
+WHAT IT LEAVES OUT
+
+On purpose.
+
+It's a timer, not a coach
+
+It keeps your splits as you tapped them, or as the Watch moved on, and shows how they compare with your earlier races. It does not write your training.
+
+It doesn't promise more than it knows
+
+Auto-detection is a helper, and a tap always wins. You choose whether it acts or only watches.
+
+It doesn't look up your result
+
+Roxxer never fetches results. You bring your own in, and you check every time before it is saved.
+
+No questions mid-race
+
+The Watch asks for its permissions before you start, never at Start. Nothing on the Watch needs an answer for the clock to keep running.
+
+No account, no feed
+
+There is no Roxxer account and no leaderboard. We do not collect your data, and there are no ads or tracking.
+
+ONE PURCHASE, NO SUBSCRIPTION
+
+The iPhone app is free to download and use. Practice on the Watch is free. Recording a race on the Watch needs a one-time unlock. It is never a subscription. The price is shown by the App Store for your country.
+
+SMALL PRINT
+
+For iPhone on iOS 26 or later, with an Apple Watch on watchOS 26 or later.
+
+Roxxer is a timer, not a coach or a medical device. You are responsible for your own training and safety.
+
+Roxxer is independent and is not affiliated with or endorsed by HYROX.
+
+Roxxer is independent and is not affiliated with or endorsed by HYROX.

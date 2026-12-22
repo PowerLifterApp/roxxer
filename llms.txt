@@ -1,0 +1,13 @@
+# Roxxer
+
+> Roxxer is a split timer for a hybrid fitness race of eight 1 km runs and eight stations.
+
+Roxxer is independent and is not affiliated with or endorsed by HYROX.
+
+## Roxxer for iPhone
+
+- [Help home](https://powerlifterapp.github.io/roxxer/ios/index.html): every topic, with search
+- [Every answer as plain text](https://powerlifterapp.github.io/roxxer/ios/help.txt): each answer names its own page
+- [Why Roxxer](https://powerlifterapp.github.io/roxxer/ios/why.html): what the app is for and what it leaves out
+- [Why Roxxer, as plain text](https://powerlifterapp.github.io/roxxer/ios/why.txt)
+- [Privacy policy](https://powerlifterapp.github.io/roxxer/ios/privacy.html): what the app keeps and where

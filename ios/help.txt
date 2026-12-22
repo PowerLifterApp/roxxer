@@ -1,0 +1,452 @@
+Roxxer Help
+===========
+
+Roxxer is a split timer for a hybrid fitness race: eight 1 km runs and eight stations. Your Apple Watch times the race, and your iPhone keeps every race, charts it and compares it with the last one. This page answers the questions people ask most.
+
+Every answer names the page that holds it.
+
+
+TOPIC: Getting started
+What Roxxer is, what it needs, and how to record your first race.
+
+QUESTION: What is Roxxer?
+Link: getting-started.html#what-is-roxxer
+
+Roxxer times every run and every station of a hybrid fitness race. You wear an Apple Watch and press Start. The Watch keeps the clock and the splits. When you finish, the race arrives on your iPhone, where you can look it over, correct it and compare it with your earlier races.
+
+A double-tap always moves on. With Assist on, the Watch moves on by itself when it is sure.
+
+Roxxer is independent and is not affiliated with or endorsed by HYROX.
+
+QUESTION: What do I need?
+Link: getting-started.html#what-do-i-need
+
+- An iPhone with iOS 26 or later.
+- An Apple Watch with watchOS 26 or later, paired with that iPhone.
+
+Races are recorded on the Watch, and the iPhone keeps them. The iPhone app is free to download and to use. Recording a race on the Watch needs a one-time unlock, and Practice on the Watch is free. See "How do I unlock recording on the Watch?" and "How do I try Roxxer before I unlock it?".
+
+QUESTION: How do I set up Roxxer?
+Link: getting-started.html#how-do-i-set-up-roxxer
+
+1. Open Roxxer on your iPhone. The first run has four pages. Tap Skip to leave it, and open it again any time from Settings → How it works.
+2. On Your race, choose your format and division. A goal time and a race day are optional.
+3. On Your Watch, check that your Watch is paired and has Roxxer. Tap Allow beside Apple Health.
+4. Open Roxxer on your Watch once. It shows Get ready and asks for Health and Motion. Roxxer asks now so that pressing Start never stops to ask.
+
+Roxxer installs on your Watch by itself, or from the Watch app on your iPhone.
+
+QUESTION: How do I record my first race?
+Link: getting-started.html#how-do-i-record-my-first-race
+
+1. Open Roxxer on your Watch.
+2. Check the format and division under the app name. Tap that line to change it.
+3. Press Start as you cross the line.
+4. Double-tap the screen at each station and each run. With Assist on, the Watch moves on by itself when it is sure.
+5. At the end, double-tap on the last station, or answer Finished? if the Watch offers it. See "How do I finish or end a race?".
+6. The race is saved on the Watch and sent to your iPhone. It appears under Races on the iPhone.
+
+If the Watch shows Unlock recording and no Start button, recording is still locked. See "How do I unlock recording on the Watch?".
+
+QUESTION: How do I try Roxxer before I unlock it?
+Link: getting-started.html#how-do-i-try-roxxer-before-i-unlock-it
+
+Practice is free. A Watch that is not unlocked opens on Practice, free. It has two things:
+
+- Try a handoff: pick one of the eight stations, jog, then start the station. The Watch uses its real sensors and tells you Caught it or Not this time. One drill says nothing about a whole race.
+- Practice race: the whole course in about two minutes, on simulated movement, with the real pages and wrist taps. A PRACTICE chip shows while it runs.
+
+Practice saves nothing: no race and no wrist-movement recording. On the iPhone, the first run lets you drag a sample race, and Races keeps a sample race until your first real one arrives.
+
+
+TOPIC: The Watch in a race
+What the Watch does while you race, and what to do when something goes wrong.
+
+QUESTION: How do I move to the next run or station?
+Link: the-watch-in-a-race.html#how-do-i-move-to-the-next-run-or-station
+
+Double-tap the screen on the Live page. The split is stamped at your first tap, and a quiet click confirms it. You can also press Next on the Controls page, which is one page to the left of Live.
+
+If the Watch has just moved on by itself, a double-tap in the next 20 seconds or so is read as that same move, so you do not skip a station by mistake. A paused race ignores taps.
+
+This is a tap with a finger on the screen. It is not the Apple Watch pinch gesture.
+
+QUESTION: How do I undo a mistake?
+Link: the-watch-in-a-race.html#how-do-i-undo-a-mistake
+
+Triple-tap the screen on the Live page. The earlier run or station reopens with its original start, and two pulses confirm it. You can also press Undo on the Controls page, or Undo in the bar at the bottom of the Live page after the Watch moves on by itself.
+
+Undo works on a move you made and on a move the Watch made. If a boundary is still wrong after the race, see "How do I correct a split?".
+
+QUESTION: Why do single taps do nothing?
+Link: the-watch-in-a-race.html#why-do-single-taps-do-nothing
+
+A single tap is ignored on purpose. Sweat, a sleeve or a barbell cannot move your race on by accident.
+
+- Double-tap: move on.
+- Triple-tap: undo.
+
+QUESTION: How do I start at my wave time?
+Link: the-watch-in-a-race.html#how-do-i-start-at-my-wave-time
+
+Press the timer button beside Start. Pick the minutes under Starts in, or choose Custom. The Watch counts down and starts the race by itself at zero. Press Start now to begin at once. −5s and +5s nudge the start, and Cancel stops the countdown.
+
+QUESTION: How do I pause a race?
+Link: the-watch-in-a-race.html#how-do-i-pause-a-race
+
+Swipe to the Controls page and press Pause. The race clock stops, PAUSED shows, and the time you spend paused is in no split. Press Resume to carry on.
+
+QUESTION: How do I finish or end a race?
+Link: the-watch-in-a-race.html#how-do-i-finish-or-end-a-race
+
+On the last station, double-tap when you are done. The race finishes.
+
+With Assist on, the Watch may offer Finished? with the finish time it proposes. Press Finish, or press Keep going if you are not done. The Watch keeps recording until you answer.
+
+To end a race early, go to the Controls page and touch and hold End for 1.5 seconds. A tap on End does nothing. A race ended early is saved as Stopped, with the runs and stations you reached.
+
+The summary shows your total and whether the race is Saved on Watch, Saved to Health and On iPhone. Press Done to leave it.
+
+QUESTION: What happens if the app or my Watch stops during a race?
+Link: the-watch-in-a-race.html#what-happens-if-the-app-or-my-watch-stops-during-a-race
+
+The Watch keeps a journal as the race goes, and a race needs no iPhone and no signal. If the app closes, the Watch restarts or the battery dies, open Roxxer on the Watch when it is back.
+
+The Start page shows Race in progress with the time, and two buttons:
+
+- Resume race rebuilds your splits from the journal and carries on.
+- Discard throws the unfinished race away, after asking you to confirm with Discard race.
+
+Practice is not offered while an unfinished race is waiting.
+
+
+TOPIC: Auto-detection
+How the Watch can move on by itself, and what you stay in charge of.
+
+QUESTION: What is auto-detection?
+Link: auto-detection.html#what-is-auto-detection
+
+During a race the Watch reads your wrist movement and your steps to work out when you stop running at a station and when you start running again. It proposes, and you decide. Every automatic change can be undone, and you can always move on yourself.
+
+A double-tap always moves on. With Assist on, the Watch moves on by itself when it is sure.
+
+Auto-detection runs in Singles, Doubles and Relay.
+
+QUESTION: What do Off, Shadow and Assist mean?
+Link: auto-detection.html#what-do-off-shadow-and-assist-mean
+
+- Off: you move on yourself, with a double-tap.
+- Shadow: the Watch only records what it would have done while you tap. Nothing moves on by itself. Its summary compares its guesses with your taps.
+- Assist: the Watch moves on by itself when it is sure. Four pulses and a bar saying Moved on tell you, and the bar has Undo.
+
+QUESTION: How do I change the auto-detection mode?
+Link: auto-detection.html#how-do-i-change-the-auto-detection-mode
+
+On the Watch, tap the line under the Start button. It reads Auto-detect on, Auto-detect: Shadow or Auto-detect off, and it opens the choice. On the iPhone, open Settings → Auto-detection and pick Assist, Shadow or Off. The change goes to the Watch.
+
+QUESTION: What does the Watch mean by Not sure yet?
+Link: auto-detection.html#what-does-the-watch-mean-by-not-sure-yet
+
+With Assist on, the bar at the bottom of the Live page can say Not sure yet and name where you still are, for example Still Run 1, with Double-tap at SkiErg under it. The Watch has seen some signs of the next station, and not enough.
+
+It keeps watching. If it becomes sure, it moves on by itself and the bar changes to Moved on. If you get there first, double-tap. The bar leaves by itself after about 15 seconds, and it shows at most once for each run or station.
+
+QUESTION: How well does auto-detection work?
+Link: auto-detection.html#how-well-does-auto-detection-work
+
+Roxxer has only been tested on made-up movement so far, so it does not say how well auto-detection works on a real wrist, and neither should you rely on it. That is why a double-tap always moves on.
+
+Shadow lets you see how it does without trusting it. Race in Shadow, tap at every boundary as usual, and the summary compares what the Watch would have done with what you tapped. With Record wrist movement on, the movement is kept so it can be looked at later. See "Are my wrist-movement recordings uploaded?".
+
+
+TOPIC: Formats, goals and pacing
+Singles, Doubles and Relay, your goal time, and the notices that help you hold a plan.
+
+QUESTION: What are Singles, Doubles and Relay?
+Link: formats-goals-and-pacing.html#what-are-singles-doubles-and-relay
+
+- Singles: you race the whole course alone.
+- Doubles: you and a partner share the stations. The time you wait while your partner works counts as part of the station. If the Watch notices you stopped some seconds ago, the bar says Moved on with how many seconds back, and Undo is there if it is wrong.
+- Relay: a team of four. You choose your member, 1 to 4, and the Watch shows YOUR LEG on your runs and stations. While your teammates race, the Watch waits. Double-tap when your leg starts.
+
+QUESTION: How do I choose my format and division?
+Link: formats-goals-and-pacing.html#how-do-i-choose-my-format-and-division
+
+On the Watch, tap the line under the app name, for example Singles · Open Men. Race setup lists Singles, Doubles and the four Relay leg members.
+
+On the iPhone, open Settings → Race to change Format, Division and, for Relay, Relay member. The same choices are in the Next race sheet, which opens from the bar at the bottom of Races. Division is Open or Pro, with Women, Men or Mixed.
+
+Settings you change on the iPhone go to the Watch.
+
+QUESTION: How do I set a goal time?
+Link: formats-goals-and-pacing.html#how-do-i-set-a-goal-time
+
+Open Settings → Race → Goal time, and turn on Goal time. The first run offers the same choice in steps of five minutes.
+
+With a goal, the Watch's Start page shows it, and the Live page shows how far ahead or behind your plan you are. The plan shares the goal across the sixteen runs and stations. You can change the target of any one station under Settings → Pacing cues.
+
+QUESTION: What are pacing cues?
+Link: formats-goals-and-pacing.html#what-are-pacing-cues
+
+Pacing cues are short notices on the Watch when you drift from your plan. Every cue is off until you turn it on, in Settings → Pacing cues:
+
+- Station targets: at half of a station's target, and 10 seconds before it.
+- Run pace: when a run is on course to finish 10 seconds behind its plan. It looks once you are 200 m in, and speaks once in a run.
+- Heart rate: when your heart rate stays above a ceiling you set for 20 seconds.
+
+A cue shows at the bottom of the Live page and leaves by itself after about six seconds. It never needs a tap. Tap my wrist is on by default, and it decides whether a cue also taps your wrist. With it off, a cue is words on the screen only. A station gets two cues at the most.
+
+With no goal time, only the stations you set a target for have a cue, and the run pace cue stays silent.
+
+QUESTION: What is the big number on the run page?
+Link: formats-goals-and-pacing.html#what-is-the-big-number-on-the-run-page
+
+The run page shows three numbers: pace now, the average pace for the run, and the time in the run. One is big, and the other two sit under it. Pick which in Settings → Big number on runs, or on the Watch under Race setup → Big number on runs. The choices are Pace, Average and Time. A station always shows its time.
+
+Pace is indoors an estimate. See "Why is there no pace indoors?".
+
+
+TOPIC: Race or simulation, and the unlock
+How a recording is filed, and what the one-time unlock covers.
+
+QUESTION: What is the difference between a race and a simulation?
+Link: race-or-simulation-and-the-unlock.html#what-is-the-difference-between-a-race-and-a-simulation
+
+A Race is an organised event. A Simulation is training, or a race at the gym. Roxxer files every recording as one or the other before it starts, and simulation is the default.
+
+Records are kept apart: a race is compared with your earlier races and a simulation with your earlier simulations. See "What are Race PR and Sim PR?". Practice is never saved, so it is neither.
+
+QUESTION: How do I file a recording as a race?
+Link: race-or-simulation-and-the-unlock.html#how-do-i-file-a-recording-as-a-race
+
+Before the start, either:
+
+- On the Watch, tap Filed as on the Start page and choose Race or Simulation.
+- On the iPhone, open the Next race sheet and choose File the next recording as, or set it in Settings → Race → File next recording as.
+
+If you set a race day, a recording made that day is filed as a race for you.
+
+After the race, open it, press Edit, and choose File as Race or File as Simulation. Each row in History says Race or Sim. When you have both kinds, a menu in the History header filters All, Races and Simulations.
+
+QUESTION: How do I unlock recording on the Watch?
+Link: race-or-simulation-and-the-unlock.html#how-do-i-unlock-recording-on-the-watch
+
+Recording a race on the Watch is the one paid thing in Roxxer. It is a one-time purchase and never a subscription. The App Store shows the price for your country.
+
+To unlock, do any one of these:
+
+- On the Watch, press Unlock recording.
+- On the iPhone, press Unlock in the bar at the bottom of Races when it says Recording is locked.
+- On the iPhone, open Settings → Apple Watch → Watch recording.
+
+Buying needs a connection once, on either device. After that the unlock is kept on the Watch and checked there when you press Start, so a race needs no phone and no signal. A race that is already running always finishes and saves.
+
+On a new device, press Restore purchase in the unlock sheet on the iPhone or on the Watch.
+
+The unlock also brings four more icons for your Home Screen, under Settings → App icon. The iPhone app stays free, and so does Practice.
+
+
+TOPIC: Results, records and corrections
+Reading a race, fixing a split, and comparing it with your best.
+
+QUESTION: What does a race page show?
+Link: results-records-and-corrections.html#what-does-a-race-page-show
+
+Open a race from Races to see:
+
+- Your name for it, the date, the format and whether it is a race or a simulation.
+- The finish time and the race strip: sixteen blocks, blue for a run and orange for a station, sized by time.
+- Three tiles: average heart rate, run fade and how you did against your goal.
+- A Runs chart, a Stations chart and a Heart rate chart.
+- The splits table, and a place for notes.
+
+Select a block, a chart mark or a table row and that run or station is highlighted everywhere on the page. A bar at the bottom shows its time, the difference from the race it is compared with and how its end was set. The heart rate chart shows only when the race has heart rate. Edit lets you rename the race.
+
+QUESTION: How do I correct a split?
+Link: results-records-and-corrections.html#how-do-i-correct-a-split
+
+Open the race and select the run or station. Press Correct in the bar at the bottom. You can also press Edit and choose Correct a boundary.
+
+A sheet shows the two segments around the boundary. If the race has a wrist-movement recording, a chart shows the movement for a minute either side, and you drag the handle. Without one, use the 5 seconds and 1 second steppers. Both new split times update as you move. Press Save to keep the change, or Cancel to leave the boundary as it was.
+
+Moving a boundary changes only those two splits. The race time stays the same. Roxxer tells you in plain words when a move is not allowed, and leaves the boundary where it was. The correction is marked as edited.
+
+QUESTION: What are Race PR and Sim PR?
+Link: results-records-and-corrections.html#what-are-race-pr-and-sim-pr
+
+A tag on a recording that beat your best. Race PR is for a race and Sim PR is for a simulation.
+
+- A race is compared with your earlier races, and a simulation with your earlier simulations. A race page also shows your best other race and your best simulation, each named.
+- The comparison is with the same format and division.
+- A record can be the whole course, a single station or your fastest kilometre.
+- It must be strictly better, by the whole second shown. The first recording of a kind is not a record.
+- Records are worked out from your recordings each time, so editing, deleting or refiling a race keeps them true.
+
+When you first see a record, the card plays a short animation and one tap. Turn it off with Celebrate records in Settings. A recording more than seven days old when you first see it does not celebrate.
+
+QUESTION: How do I add my official result?
+Link: results-records-and-corrections.html#how-do-i-add-my-official-result
+
+Open the race, press Edit, and choose Add official result. Choose one way:
+
+- Scan a screenshot: Roxxer reads the times on your iPhone. Nothing is uploaded.
+- Paste the text: copy the splits from the result page.
+- Type them in: the runs, the stations and the transition time, or only the total. The total alone is enough.
+
+You check every time on Check the times before it is saved. A time that cannot be read is left empty and never guessed. Your recording is never changed. The race page then shows both side by side.
+
+Roxxer never fetches results by itself. Open your result on the organiser's site, then bring it here.
+
+If you set a race day, you can turn on Remind me the day after and Roxxer sends one reminder to add your result.
+
+QUESTION: Why do the official splits differ from mine?
+Link: results-records-and-corrections.html#why-do-the-official-splits-differ-from-mine
+
+Roxxer times a station from the moment you stop running at it until your first running step away. Official results count the way to and from each station apart, as transition time, so official runs are shorter and the stations are different. Jogging through a transition counts as run in Roxxer.
+
+When your result gives the transition time only as one sum, the strip shares it out evenly and says so. Compare the totals, and use the splits to see where the time went.
+
+QUESTION: How do I delete a race?
+Link: results-records-and-corrections.html#how-do-i-delete-a-race
+
+On Races, swipe the race, the card at the top or a row in History, and press Delete. Then confirm with Delete race. This removes the race and its wrist-movement recording, and cannot be undone. With iCloud on, the race is removed from your other iPhones too.
+
+Deleting a race does not delete the workout the Watch saved in Apple Health. Remove that in the Health app.
+
+
+TOPIC: iCloud and your data
+Where your races live, and how to get them out and back in.
+
+QUESTION: Does Roxxer sync with iCloud?
+Link: icloud-and-your-data.html#does-roxxer-sync-with-icloud
+
+Yes, on the iPhone. When your iPhone is signed into iCloud, your races and settings sync through your own private iCloud database. Only your Apple Account can read them. We cannot. There is no Roxxer account and no Roxxer server.
+
+- The Watch does not sync with iCloud itself. It sends each finished race to your iPhone, and the iPhone syncs it.
+- Settings → iCloud shows how it stands and has a switch to turn it off on that iPhone.
+- If iCloud is full, races stay on the iPhone, and that page says so.
+- If you sign into a different Apple Account, Roxxer stops and asks before it sends anything to the new one.
+- The unlock is not in iCloud. It comes from your Apple Account.
+
+QUESTION: Are my wrist-movement recordings uploaded?
+Link: icloud-and-your-data.html#are-my-wrist-movement-recordings-uploaded
+
+No. A wrist-movement recording is never uploaded to iCloud or anywhere else, and it is left out of your iPhone's own backup. It is a personal file.
+
+It stays on the Watch until it has reached your iPhone, then it stays on the iPhone until you delete it or share it. It is not in an export or a backup. In Settings → Recording, Record wrist movement turns recording on or off. It is on until you turn it off. Recordings lists them. Press the share button on one to send it somewhere yourself, and swipe to delete it.
+
+QUESTION: How do I export my races?
+Link: icloud-and-your-data.html#how-do-i-export-my-races
+
+Open Settings → Your data. Under Export:
+
+- Spreadsheet (CSV) shares two files: one row for each race, and one row for each run or station.
+- Backup (JSON) shares one file holding everything as Roxxer keeps it.
+
+Nothing leaves your iPhone unless you send the file somewhere. Wrist-movement recordings are not in an export. If some saved files cannot be read by this version, the page says how many are left out.
+
+QUESTION: How do I back up and restore my races?
+Link: icloud-and-your-data.html#how-do-i-back-up-and-restore-my-races
+
+Keep the Backup (JSON) file somewhere safe. To put it back, open Settings → Your data and choose A Roxxer backup under Import.
+
+A race that is already here is skipped, unless the file's copy was edited later, and then it is updated. Your settings come back too. A file from a newer version of Roxxer is refused, with a reason.
+
+QUESTION: How do I bring in races from another app?
+Link: icloud-and-your-data.html#how-do-i-bring-in-races-from-another-app
+
+An AI chat can turn another app's export, or a screenshot of your results, into a file Roxxer reads.
+
+1. Open Settings → Your data → From another app and press Copy prompt.
+2. Paste it into an AI chat, and add your old export or screenshots.
+3. Save the file it gives you, then press Import file in Roxxer.
+
+Roxxer shows every race before it is added, and marks it Imported. An imported race has no heart rate. If one date or time cannot be read, the whole file is refused, so nothing arrives half right.
+
+What you give an AI chat goes to the company that runs it, and not to Roxxer.
+
+QUESTION: What does Roxxer do with Apple Health?
+Link: icloud-and-your-data.html#what-does-roxxer-do-with-apple-health
+
+On the Watch, a race is recorded as one workout in Apple Health, as a Cross Training workout indoors, with your heart rate and active energy. Each split is marked inside the workout. The summary says Saved to Health only when Health has it, and Not saved to Health if not.
+
+Roxxer reads your heart rate on the Watch during the race to show it live and to chart it afterwards. It asks for Health on the iPhone in the first run, and on the Watch the first time it opens, and never when you press Start. It never uses Health data for ads and never sends it to us.
+
+Change access in the Health app: Sharing → Apps → Roxxer.
+
+
+TOPIC: Privacy
+What Roxxer does and does not do with your data.
+
+QUESTION: What data does Roxxer collect?
+Link: privacy-help.html#what-data-does-roxxer-collect
+
+None. Roxxer has no account, no ads, no analytics and no tracking, and no server of its own. Your races stay on your iPhone and Watch, and in your own private iCloud when you are signed in. Apart from Apple's own services, iCloud and the App Store, the app talks to nothing on the internet, and it never looks up your results for you. The full policy is in the Privacy Policy.
+
+QUESTION: Why does Roxxer ask for Health, Motion and notifications?
+Link: privacy-help.html#why-does-roxxer-ask-for-health-motion-and-notifications
+
+Each one is for one job:
+
+- Health: the Watch saves your race as a workout and reads your heart rate during it.
+- Motion: the Watch reads wrist movement and steps during a race, to tell when you move from a run to a station. Without it there is no pace.
+- Notifications: only for the optional reminder, the day after a race day you set, to add your result.
+
+Health and Motion are asked for during setup, and never when you press Start. Notifications are asked for only when you turn on Remind me the day after.
+
+QUESTION: How do I delete my data?
+Link: privacy-help.html#how-do-i-delete-my-data
+
+- A race: see "How do I delete a race?".
+- A wrist-movement recording: Settings → Recording → Recordings, swipe the recording and delete it.
+- The app: deleting Roxxer removes its copy on that device. Your private iCloud copy stays until you remove it in the Settings app on your iPhone, under your name, iCloud → Manage Account Storage → Roxxer.
+- Health workouts: delete them in the Health app.
+
+
+TOPIC: When something goes wrong
+The usual causes and fixes.
+
+QUESTION: Why does Roxxer not find my Watch?
+Link: when-something-goes-wrong.html#why-does-roxxer-not-find-my-watch
+
+The bar at the bottom of Races says what is missing. No Apple Watch paired means no Watch is paired with this iPhone. Finish setup on your Watch comes with a line under it, such as Roxxer is not on it yet or Open Roxxer on it once.
+
+- Check that your Watch is paired with this iPhone.
+- Roxxer installs on the Watch by itself. If it has not, open the Watch app on your iPhone and install Roxxer from there.
+- Open Roxxer on the Watch once, so it can report that it is ready.
+
+Settings → Apple Watch shows the Watch's state and when the last race arrived.
+
+QUESTION: Why did my race not arrive on my iPhone?
+Link: when-something-goes-wrong.html#why-did-my-race-not-arrive-on-my-iphone
+
+Nothing is lost. The Watch keeps every race and sends it again until your iPhone confirms. On the Watch's summary, Waiting for iPhone or Not sent to iPhone yet means it is still to arrive, and On iPhone means it is there.
+
+Open Roxxer on your iPhone, keep the Watch close, and give it a minute. Do not delete anything on the Watch. Settings → Apple Watch → Last race received shows when the last one came.
+
+QUESTION: Why is there no pace indoors?
+Link: when-something-goes-wrong.html#why-is-there-no-pace-indoors
+
+Indoors there is no GPS. Pace is the Watch's estimate from your arm swing and steps, so it is not exact. It does not exist in the first seconds of a run, and the big number shows dashes until it does. The time in the run is under it from the first second. If you would rather see the time, change it. See "What is the big number on the run page?".
+
+QUESTION: Why is there no heart rate?
+Link: when-something-goes-wrong.html#why-is-there-no-heart-rate
+
+- Heart rate needs Health allowed on the Watch. Without it the race is still timed, and the Start page says No heart rate: Health is off.
+- The Watch needs to be worn snug against your skin.
+- The Heart rate chart shows only when the race has heart rate.
+- Imported races carry no heart rate.
+- Heart rate is not kept in iCloud, so a race that reached another iPhone through iCloud has none there. A backup carries it.
+
+QUESTION: What if I said no to a permission?
+Link: when-something-goes-wrong.html#what-if-i-said-no-to-a-permission
+
+Roxxer still works. The race starts at once, and the Start page says in one line what is missing:
+
+- Without Health, the race is timed with no heart rate and is not saved to Health.
+- Without Motion, the Watch cannot count your steps, so there is no pace and it has less to find a station by. Count on your own double-taps.
+
+To change an answer, open the Health app on your iPhone and go to Sharing → Apps → Roxxer, and use the Watch's Settings for Motion. On the iPhone, Settings shows Allow beside Apple Health if you have not been asked yet.
+
+
+Roxxer is independent and is not affiliated with or endorsed by HYROX.
