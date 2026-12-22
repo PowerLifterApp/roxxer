@@ -10,7 +10,7 @@ FROM YOUR WRIST
 Eight 1 km runs and eight stations, timed without a button to find.
 
 - One clock for the race, and one for the run or station you are in. Your race total and how far ahead or behind your goal you are, and what comes next.
-- A double-tap on the screen moves on, and a triple-tap undoes it. A single tap does nothing, so sweat and a sleeve cannot change your race.
+- A double-tap on the screen moves on, and a triple-tap undoes it. A single tap never moves on, so sweat and a sleeve cannot change your splits.
 - Start at once, or count down to your wave time.
 - A race needs no phone and no signal. The Watch keeps the race, and sends it to your iPhone when you finish.
 - When you allow Health, your race is saved there as one workout, with your heart rate.

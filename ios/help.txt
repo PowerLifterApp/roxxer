@@ -30,7 +30,7 @@ QUESTION: How do I set up Roxxer?
 Link: getting-started.html#how-do-i-set-up-roxxer
 
 1. Open Roxxer on your iPhone. The first run has four pages. Tap Skip to leave it, and open it again any time from Settings → How it works.
-2. On Your race, choose your format and division. A goal time and a race day are optional.
+2. On Your setup, choose the format and division you train for. A goal time is optional, and so is adding your races under Your races.
 3. On Your Watch, check that your Watch is paired and has Roxxer. Tap Allow beside Apple Health.
 4. Open Roxxer on your Watch once. It shows Get ready and asks for Health and Motion. Roxxer asks now so that pressing Start never stops to ask.
 
@@ -53,8 +53,10 @@ Link: getting-started.html#how-do-i-try-roxxer-before-i-unlock-it
 
 Practice is free. A Watch that is not unlocked opens on Practice, free. It has two things:
 
-- Try a handoff: pick one of the eight stations, jog, then start the station. The Watch uses its real sensors and tells you Caught it or Not this time. One drill says nothing about a whole race.
-- Practice race: the whole course in about two minutes, on simulated movement, with the real pages and wrist taps. A PRACTICE chip shows while it runs.
+- Try a handoff shows whether the Watch notices by itself when you stop running and start a station. Pick a station you can do where you are, jog for about 30 seconds, then start it. The Watch uses its real sensors and tells you Caught it or Not this time. One drill says nothing about a whole race.
+- Practice race is a demo. The Watch plays a whole race in about two minutes on made-up movement, so you see the pages and feel the wrist taps before race day. Stand still and watch. A PRACTICE chip shows while it runs.
+
+Each one opens with a page that says what will happen and what to do. Press Start or Play demo when you are ready.
 
 Practice saves nothing: no race and no wrist-movement recording. On the iPhone, the first run lets you drag a sample race, and Races keeps a sample race until your first real one arrives.
 
@@ -81,10 +83,24 @@ Undo works on a move you made and on a move the Watch made. If a boundary is sti
 QUESTION: Why do single taps do nothing?
 Link: the-watch-in-a-race.html#why-do-single-taps-do-nothing
 
-A single tap is ignored on purpose. Sweat, a sleeve or a barbell cannot move your race on by accident.
+A single tap never moves on, on purpose. Sweat, a sleeve or a barbell cannot move your race on by accident.
 
 - Double-tap: move on.
 - Triple-tap: undo.
+
+With Time transitions on, a single tap in a race marks a transition, and still moves nothing. See "How do I time my transitions?".
+
+QUESTION: How do I time my transitions?
+Link: the-watch-in-a-race.html#how-do-i-time-my-transitions
+
+The transition is the way between the running course and a station. The Watch cannot sense where it begins, so you mark it with taps.
+
+1. On the iPhone, turn on Settings → Time transitions. It is off until you do.
+2. In a recording filed as a race, tap the Live page once as you enter the transition area. The Watch says Transition starts.
+3. Double-tap at the station as usual, or let the Watch move on.
+4. After the station, tap once as you leave the area. The Watch says Transition over.
+
+The race page then shows Transitions, with the way in and out of each station and the sum. This time is part of your runs, and no split changes. If you forget a tap, that one is left out and the page says the sum is not the whole race's. A tap more than two minutes from a station is not counted.
 
 QUESTION: How do I start at my wave time?
 Link: the-watch-in-a-race.html#how-do-i-start-at-my-wave-time
@@ -177,16 +193,41 @@ Link: formats-goals-and-pacing.html#what-are-singles-doubles-and-relay
 QUESTION: How do I choose my format and division?
 Link: formats-goals-and-pacing.html#how-do-i-choose-my-format-and-division
 
-On the Watch, tap the line under the app name, for example Singles · Open Men. Race setup lists Singles, Doubles and the four Relay leg members.
+There is one setup for training, and each race you add has its own. See "How do I add the races I have coming up?".
 
-On the iPhone, open Settings → Race to change Format, Division and, for Relay, Relay member. The same choices are in the Next race sheet, which opens from the bar at the bottom of Races. Division is Open or Pro, with Women, Men or Mixed.
+On the iPhone, open Settings and look under Training to change Format, Division and, for Relay, Relay member. The same choices are in the Race setup sheet, which opens from the bar at the bottom of Races.
+
+On the Watch, tap the line under the app name, for example Singles · Open Men. Race setup lists Singles, Doubles and the four Relay leg members. When the Watch shows one of your races, the change is for that race.
+
+The divisions depend on the format:
+
+- Singles: Women or Men, Open or Pro.
+- Doubles: Women or Men, Open or Pro, and Mixed, which is Open only.
+- Relay: Women, Men or Mixed, Open only.
+
+In Singles and Doubles, the Watch shows the weight at each station that has one. Open Mixed has the same weights as Open Men. Check them against your event's own rules.
 
 Settings you change on the iPhone go to the Watch.
+
+QUESTION: How do I add the races I have coming up?
+Link: formats-goals-and-pacing.html#how-do-i-add-the-races-i-have-coming-up
+
+1. On the iPhone, open Settings → Your races, or tap the bar at the bottom of Races.
+2. Press Add a race.
+3. Give it a name and a date, and choose its format, division and goal time. Then press Add.
+
+Add as many as you like. Each has its own category, goal and day, and your training setup stays as it is.
+
+On the day, the Watch opens with that race and files the recording as a race. With two races on one day, the second comes up once the first is recorded in full. A race you ended early stays up, so a false start does not use it up. To pick a different one, tap Filed as on the Watch's Start page.
+
+Tap a race to change it. Recorded turns on by itself once the Watch has saved the whole race. Delete race there removes only the plan, never a recording.
 
 QUESTION: How do I set a goal time?
 Link: formats-goals-and-pacing.html#how-do-i-set-a-goal-time
 
-Open Settings → Race → Goal time, and turn on Goal time. The first run offers the same choice in steps of five minutes.
+A goal belongs to a race. Open the race under Settings → Your races and set Goal time. For training, set Goal time under Training in Settings. The first run offers the training goal in steps of five minutes.
+
+A race keeps the goal it was recorded with, so a later change does not touch it.
 
 With a goal, the Watch's Start page shows it, and the Live page shows how far ahead or behind your plan you are. The plan shares the goal across the sixteen runs and stations the way your last full race on the Watch in that format went, or in a typical way until there is one. You can change the target of any one station under Settings → Pacing cues.
 
@@ -226,10 +267,10 @@ Link: race-or-simulation-and-the-unlock.html#how-do-i-file-a-recording-as-a-race
 
 Before the start, either:
 
-- On the Watch, tap Filed as on the Start page and choose Race or Simulation.
-- On the iPhone, open the Next race sheet and choose File the next recording as, or set it in Settings → Race → File next recording as.
+- On the Watch, tap Filed as on the Start page and choose Simulation, one of your races, or Another race. With no races added, the choice is Race or Simulation.
+- On the iPhone, open the Race setup sheet from the bar at the bottom of Races and choose File the next recording as, or set File next recording as in Settings.
 
-The choice is for one recording. Once a race is saved it goes back to Simulation. If you set a race day, a recording made that day is filed as a race for you.
+The choice is for one recording. Once a race is saved it goes back to Simulation. On the day of a race you added, a recording is filed as that race for you.
 
 After the race, open it, press Edit, and choose File as Race or File as Simulation. Each row in History says Race or Sim. When you have both kinds, a menu in the History header filters All, Races and Simulations.
 
@@ -302,7 +343,20 @@ You check every time on Check the times before it is saved. A time that cannot b
 
 Roxxer never fetches results by itself. Open your result on the organiser's site, then bring it here.
 
-If you set a race day, you can turn on Remind me the day after and Roxxer sends one reminder to add your result.
+The picture may not show the total. Roxxer then adds up the splits, says so, and lets you type the official total instead.
+
+For one reminder the day after each race, open a race under Settings → Your races and turn on Remind me the day after a race.
+
+QUESTION: How do I add a race I did not record?
+Link: results-records-and-corrections.html#how-do-i-add-a-race-i-did-not-record
+
+If you have the official result of an earlier race, you can add it without a recording.
+
+1. On Races, press the plus button, Add a past race.
+2. Press Scan, paste or type the times, and check them. The total alone is enough.
+3. Give the race a name, a date, a format and a division, then press Save.
+
+It appears with your other races, with no heart rate.
 
 QUESTION: Why do the official splits differ from mine?
 Link: results-records-and-corrections.html#why-do-the-official-splits-differ-from-mine
@@ -395,9 +449,9 @@ Each one is for one job:
 
 - Health: the Watch saves your race as a workout and reads your heart rate during it.
 - Motion: the Watch reads wrist movement and steps during a race, to tell when you move from a run to a station. Without it there is no pace.
-- Notifications: only for the optional reminder, the day after a race day you set, to add your result.
+- Notifications: only for the optional reminder, the day after a race you added, to add your result.
 
-Health and Motion are asked for during setup, and never when you press Start. Notifications are asked for only when you turn on Remind me the day after.
+Health and Motion are asked for during setup, and never when you press Start. Notifications are asked for only when you turn on Remind me the day after a race.
 
 QUESTION: How do I delete my data?
 Link: privacy-help.html#how-do-i-delete-my-data
