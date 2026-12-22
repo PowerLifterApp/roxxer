@@ -11,3 +11,11 @@ Roxxer is independent and is not affiliated with or endorsed by HYROX.
 - [Why Roxxer](https://powerlifterapp.github.io/roxxer/ios/why.html): what the app is for and what it leaves out
 - [Why Roxxer, as plain text](https://powerlifterapp.github.io/roxxer/ios/why.txt)
 - [Privacy policy](https://powerlifterapp.github.io/roxxer/ios/privacy.html): what the app keeps and where
+
+## Roxxer for Android
+
+- [Help home](https://powerlifterapp.github.io/roxxer/android/index.html): every topic, with search
+- [Every answer as plain text](https://powerlifterapp.github.io/roxxer/android/help.txt): each answer names its own page
+- [Why Roxxer](https://powerlifterapp.github.io/roxxer/android/why.html): what the app is for and what it leaves out
+- [Why Roxxer, as plain text](https://powerlifterapp.github.io/roxxer/android/why.txt)
+- [Privacy policy](https://powerlifterapp.github.io/roxxer/android/privacy.html): what the app keeps and where
