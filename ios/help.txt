@@ -313,11 +313,11 @@ Open a race from Races to see:
 
 - Your name for it, the date, the format and whether it is a race or a simulation.
 - The finish time and the race strip: sixteen blocks, blue for a run and orange for a station, sized by time.
-- Two tiles: average heart rate and how you did against your goal.
-- A Runs chart, a Stations chart and a Heart rate chart. Under the runs is your run fade: how much slower or faster your last run was than your first.
+- Tiles for your average run, your average heart rate and how you did against your goal.
+- A Runs chart, a Stations chart and a Heart rate chart. Under the runs is your run fade: how much slower or faster runs 5 to 7 were than runs 2 to 4, by the middle time of each three. Run 1 is a hollow dot and is left out of the average, the fastest and the fade, because its length differs between venues.
 - The splits table, and a place for notes.
 
-Select a block, a chart mark or a table row and that run or station is highlighted everywhere on the page. A bar at the bottom shows its time, the difference from the race it is compared with and how its end was set. The heart rate chart shows only when the race has heart rate. Edit lets you rename the race.
+Select a block, a chart mark or a table row and that run or station is highlighted everywhere on the page. A bar at the bottom shows its time, the difference from the race it is compared with and how its end was set. When you have another result of the same kind, format and division, a station has a button there that opens every time you have for it. The heart rate chart shows only when the race has heart rate. Edit lets you rename the race.
 
 QUESTION: How do I correct a split?
 Link: results-records-and-corrections.html#how-do-i-correct-a-split
@@ -335,12 +335,24 @@ A tag on a recording that beat your best. Race PR is for a race and Sim PR is fo
 
 - A race is compared with your earlier races, and a simulation with your earlier simulations. A race page also shows your best other race and your best simulation, each named.
 - The comparison is with the same format and division.
-- A record can be the whole course, a single station or your fastest kilometre.
+- A record can be the whole course, a single station or your fastest kilometre. Run 1 is never the fastest kilometre, because it can be shorter than 1 km.
 - It must be strictly better, by the whole second shown. The first recording of a kind is not a record.
 - A past race you added with a total and only some of its splits holds no record, because it may be a race you stopped.
 - Records are worked out from your recordings each time, so editing, deleting or refiling a race keeps them true.
 
 When you first see a record, the card plays a short animation and one tap. Turn it off with Celebrate records in Settings. A recording more than seven days old when you first see it does not celebrate.
+
+QUESTION: How do I see my progress across races?
+Link: results-records-and-corrections.html#how-do-i-see-my-progress-across-races
+
+Press Progress on Races. It shows once you have two whole races, or two whole simulations, in the same format and division. Races and simulations are never mixed in one number. If you race in more than one format or division, choose which one at the top.
+
+- Finish time splits each finish into stations, runs with transitions, and run 1. Run 1 is apart because its length differs between venues.
+- Furthest from your best needs three results. It compares the middle of your last three times at a station with your best one. A difference under 10 seconds or 5 %, whichever is larger, counts as close to your best, because two clocks can differ by that much. A slow floor or a crowd can be the reason for a larger one.
+- Press a station to see every time you have for it. With four results, it also says how that station and the others went that day, against your other results.
+- Transitions shows once two races have a transition time, from an official result or from your own taps.
+
+A relay you recorded shows your finish and your own stations, and no transitions. One you added shows the finish only. A past race with only a total counts for the finish time.
 
 QUESTION: How do I compare two races?
 Link: results-records-and-corrections.html#how-do-i-compare-two-races
@@ -462,7 +474,7 @@ An AI chat can turn another app's export, or a screenshot of your results, into 
 2. Paste it into an AI chat, and add your old export or screenshots.
 3. Save the file it gives you, then press Import file in Roxxer.
 
-Roxxer shows every race before it is added, and marks it Imported. An imported race has no heart rate. If one date or time cannot be read, the whole file is refused, so nothing arrives half right.
+Roxxer shows every race before it is added. An added race says Imported on its page. An imported race has no heart rate. If one date or time cannot be read, the whole file is refused, so nothing arrives half right.
 
 What you give an AI chat goes to the company that runs it, and not to Roxxer.
 
