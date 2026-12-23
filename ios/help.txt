@@ -88,7 +88,7 @@ A single tap never moves on, on purpose. Sweat, a sleeve or a barbell cannot mov
 - Double-tap: move on.
 - Triple-tap: undo.
 
-With Time transitions on, a single tap in a race marks a transition, and still moves nothing. See "How do I time my transitions?".
+With Time transitions on, a single tap in a recording filed as a race can mark a transition, and still moves nothing. See "How do I time my transitions?".
 
 QUESTION: How do I time my transitions?
 Link: the-watch-in-a-race.html#how-do-i-time-my-transitions
@@ -99,6 +99,8 @@ The transition is the way between the running course and a station. The Watch ca
 2. In a recording filed as a race, tap the Live page once as you enter the transition area. The Watch says Transition starts.
 3. Double-tap at the station as usual, or let the Watch move on.
 4. After the station, tap once as you leave the area. The Watch says Transition over.
+
+With Assist on, the Watch may still show the station when you leave the area. Tap anyway. The Watch says nothing then, and keeps the tap. It counts if the Watch moves on by itself and starts the run before your tap. If you move on yourself, double-tap, wait until the Watch shows the run, and then tap. A tap made before your double-tap does not count, and three quick taps undo.
 
 The race page then shows Transitions, with the way in and out of each station and the sum. This time is part of your runs, and no split changes. If you forget a tap, that one is left out and the page says the sum is not the whole race's. A tap more than two minutes from a station is not counted.
 
@@ -335,6 +337,7 @@ A tag on a recording that beat your best. Race PR is for a race and Sim PR is fo
 - The comparison is with the same format and division.
 - A record can be the whole course, a single station or your fastest kilometre.
 - It must be strictly better, by the whole second shown. The first recording of a kind is not a record.
+- A past race you added with a total and only some of its splits holds no record, because it may be a race you stopped.
 - Records are worked out from your recordings each time, so editing, deleting or refiling a race keeps them true.
 
 When you first see a record, the card plays a short animation and one tap. Turn it off with Celebrate records in Settings. A recording more than seven days old when you first see it does not celebrate.
@@ -363,7 +366,7 @@ You check every time on Check the times before it is saved. A time that cannot b
 
 Roxxer never fetches results by itself. Open your result on the organiser's site, then bring it here.
 
-The picture may not show the total. Roxxer then adds up the splits, says so, and lets you type the official total instead.
+The picture may not show the total. When it shows every split and the transition time, Roxxer adds them up, says so, and lets you type the official total instead.
 
 For one reminder the day after each race, open a race under Settings → Your races and turn on Remind me the day after a race.
 
@@ -378,7 +381,9 @@ If you have the official result of an earlier race, you can add it without a rec
 
 It appears with your other races, with no heart rate. It shows the times of the result, with the transitions as one sum.
 
-If you recorded a race that day in the same format and division, Roxxer asks whether the result belongs to it. Choose Add to my recording and it stays one race.
+If you have a total and only some of the splits, the race shows the total, and the sheet says so before you press Save. The splits you gave are listed on the race's page. To add the rest later, open the race, press Edit and choose Change official result. Splits from the start that add up to the total are different: the race is kept as one you stopped there.
+
+If you have one recording from that day in the same format and division, with no official result yet, Roxxer asks whether the result belongs to it. In a relay it must be as the same member. A race counts before a simulation, and with more than one to choose from, Roxxer does not ask. Choose Add to my recording and it stays one race.
 
 QUESTION: Why do the official splits differ from mine?
 Link: results-records-and-corrections.html#why-do-the-official-splits-differ-from-mine
