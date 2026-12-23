@@ -119,7 +119,7 @@ Swipe to the Controls page and press Pause. The race clock stops, PAUSED shows, 
 QUESTION: How do I finish or end a race?
 Link: the-watch-in-a-race.html#how-do-i-finish-or-end-a-race
 
-On the last station, double-tap when you are done. The race finishes.
+On the last station, double-tap when you are done. The race finishes. In the first 30 seconds of that station a double-tap does not finish the race, because a finish cannot be undone on the Watch. If you really are done by then, hold End on the Controls page.
 
 With Assist on, the Watch may offer Finished? with the finish time it proposes. Press Finish, or press Keep going if you are not done. The Watch keeps recording until you answer.
 
@@ -545,7 +545,7 @@ Open Roxxer on your iPhone, keep the Watch close, and give it a minute. Do not d
 QUESTION: Why is there no pace indoors?
 Link: when-something-goes-wrong.html#why-is-there-no-pace-indoors
 
-Indoors there is no GPS. Pace is the Watch's estimate from your arm swing and steps, so it is not exact. It does not exist in the first seconds of a run, and the big number shows dashes until it does. The time in the run is under it from the first second. If you would rather see the time, change it. See "What is the big number on the run page?".
+Indoors there is no GPS. Pace is the Watch's estimate from your arm swing and steps, so it is not exact. It does not exist in the first seconds of a run, and the big number shows dashes until it does. The dashes also come back when the Watch has had no new reading for 20 seconds. The time in the run is under it from the first second. If you would rather see the time, change it. See "What is the big number on the run page?".
 
 QUESTION: Why is there no heart rate?
 Link: when-something-goes-wrong.html#why-is-there-no-heart-rate
