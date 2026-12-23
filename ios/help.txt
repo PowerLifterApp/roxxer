@@ -359,7 +359,7 @@ Link: results-records-and-corrections.html#how-do-i-compare-two-races
 
 Open a race and press Compare races. Roxxer opens it beside your last race before it. Press Compared with to choose another. You can choose any race in the same format.
 
-The page shows the change in your total, runs, stations and transitions, the biggest gains and losses, then every run and station side by side.
+The page shows the change in your total, runs, stations and transitions, the biggest gains and losses, then every run and station side by side. Run 1 is never among the gains and losses, because its length differs between venues.
 
 - If both races have a full official result, Roxxer compares the official times.
 - If not, and you recorded both, it compares your recordings. Recorded runs include your transitions.
