@@ -88,7 +88,7 @@ A single tap never moves on, on purpose. Sweat, a sleeve or a barbell cannot mov
 - Double-tap: move on.
 - Triple-tap: undo.
 
-With Time transitions on, a single tap on a run in a race marks a transition, and still moves nothing. See "How do I time my transitions?".
+With Time transitions on, a single tap in a recording filed as a race can mark a transition, and still moves nothing. See "How do I time my transitions?".
 
 QUESTION: How do I time my transitions?
 Link: the-watch-in-a-race.html#how-do-i-time-my-transitions
@@ -99,6 +99,8 @@ The transition is the way between the running course and a station. The watch ca
 2. In a recording filed as a race, tap the Live page once as you enter the transition area. The watch says Transition starts.
 3. Double-tap at the station as usual, or let the watch move on.
 4. After the station, tap once as you leave the area. The watch says Transition over.
+
+With Assist on, the watch may still show the station when you leave the area. Tap anyway. The watch says nothing then, and keeps the tap. It counts if the watch moves on by itself and starts the run before your tap. If you move on yourself, double-tap, wait until the watch shows the run, and then tap. A tap made before your double-tap does not count, and three quick taps undo.
 
 The race page then shows Transitions, with the way in and out of each station and the sum. This time is part of your runs, and no split changes. If you forget a tap, that one is left out and the page says the sum is not the whole race's. A tap more than two minutes from a station is not counted.
 
@@ -372,6 +374,8 @@ If you have the official result of an earlier race, you can add it without a rec
 3. Give the race a name, a date, a format and a division, then press Save.
 
 It appears with your other races, with no heart rate. It shows the times of the result, with the transitions as one sum.
+
+If you have a total and only some of the splits, the race shows the total, and the sheet says so before you press Save. The splits you gave are listed on the race's page. To add the rest later, open the race, press Edit and choose Change official result. Splits from the start that add up to the total are different: the race is kept as one you stopped there.
 
 If you have one recording from that day in the same format and division, with no official result yet, Roxxer asks whether the result belongs to it. In a relay it must be as the same member. A race counts before a simulation, and with more than one to choose from, Roxxer does not ask. Choose Add to my recording and it stays one race.
 
