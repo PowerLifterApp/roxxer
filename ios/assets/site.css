@@ -335,6 +335,9 @@ kbd { padding: 5px 9px; border: 1px solid var(--line); border-radius: 7px; font:
 .prose { padding: 26px 28px 18px; }
 .prose h2 { margin-top: 30px; }
 .prose h2:first-child { margin-top: 0; }
+/* A policy's short version, for the reader who stops there. */
+.gist { margin: 20px 0 28px; padding: 20px 22px 10px; border-radius: 18px; background: radial-gradient(75% 120% at 0 0, var(--tint-run), transparent 72%), radial-gradient(75% 120% at 100% 100%, var(--tint-station), transparent 72%), var(--panel); }
+.gist + hr, hr:has(+ .gist) { display: none; }
 hr { height: 1px; margin: 26px 0; border: 0; background: var(--line); }
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 26px; }
 .pager a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; color: var(--fg); text-decoration: none; transition: transform .15s ease; }
@@ -350,12 +353,17 @@ hr { height: 1px; margin: 26px 0; border: 0; background: var(--line); }
 .point .panel { margin: 0 -24px; height: 176px; }
 .point h2 { margin-top: 24px; }
 .point li { margin: 9px 0; }
+.point.wide { padding: 8px 28px 18px; background: radial-gradient(60% 150% at 0 0, var(--tint-run), transparent 72%), radial-gradient(60% 150% at 100% 100%, var(--tint-station), transparent 72%), var(--card); }
+.point.wide h2 { font-size: 1.75rem; letter-spacing: -.022em; }
 .outs, .print, .wide { grid-column: 1 / -1; }
 .outs { margin: 34px 0 20px; }
 .outs h2 { font-size: 1.75rem; letter-spacing: -.022em; }
 .outs > p { color: var(--muted); }
 .outs > div { display: flex; flex-wrap: wrap; gap: 12px; }
-.outs .card { flex: 1 1 300px; padding: 20px 22px 10px; }
+/* What the app leaves out is crossed. The cross has no colour of its own: blue and orange are the race's. */
+.outs .card { position: relative; flex: 1 1 300px; padding: 20px 22px 10px 66px; }
+.outs .card::before { content: ""; position: absolute; left: 22px; top: 18px; width: 30px; height: 30px; border-radius: 10px; background: var(--control); }
+.outs .card::after { content: ""; position: absolute; left: 30px; top: 26px; width: 14px; height: 14px; transform: rotate(45deg); background: linear-gradient(var(--fg), var(--fg)) center / 100% 2.2px no-repeat, linear-gradient(var(--fg), var(--fg)) center / 2.2px 100% no-repeat; }
 .outs h3 { margin-top: 0; font-size: 1.125rem; }
 .print { margin: 24px 4px 0; font-size: .875rem; color: var(--muted); }
 .print h2 { font-size: .9375rem; }
@@ -368,7 +376,10 @@ hr { height: 1px; margin: 26px 0; border: 0; background: var(--line); }
 .plain .course { margin-top: 0; }
 .doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; margin: 30px 0 0; }
 .doors li { margin: 0; padding: 24px 26px 18px; }
-.doors p a { position: relative; z-index: 1; }
+.go { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; }
+.go a { position: relative; z-index: 1; display: flex; align-items: center; min-height: 42px; padding: 0 17px; border-radius: 99px; background: var(--control); color: var(--fg); font-size: .9375rem; font-weight: 600; text-decoration: none; }
+.go a:first-child { background: var(--fill); color: var(--on-fill); }
+.go a:hover { opacity: .84; }
 
 footer.site { padding: 24px 0 calc(28px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); font-size: .9375rem; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 0 10px; }
@@ -480,6 +491,9 @@ footer.site .fine { margin: 0; font-size: .875rem; }
   .pager a { align-items: flex-start; }
   .title .ic { width: 46px; height: 46px; border-radius: 15px; }
   .act, .act .btn { width: 100%; }
+  .doors li { padding: 22px 20px 16px; }
+  .go { gap: 6px; }
+  .go a { padding: 0 14px; }
 }
 @media (max-width: 350px) {
   .topics > li:nth-child(n) { grid-column: 1 / -1; }
