@@ -272,7 +272,7 @@ Before the start, either:
 - On the Watch, tap Next on the Start page. Under Race, choose one of your races or Another race. With no races added, the choice is Race.
 - On the iPhone, open the Race setup sheet from the bar at the bottom of Races, tap the line under Next recording, and choose the same way.
 
-A choice of a race is for one recording. Once a race is saved, the Watch goes back to a simulation. On the day of a race you added, a recording is filed as that race for you.
+A choice of a race is for one recording. Once a race is saved, the Watch goes back to a simulation. On the day of a race you added, a recording is filed as that race for you. If you race twice in one day, add both races: once the first is saved, the second comes next.
 
 After the race, open it, press Edit, and choose File as Race or File as Simulation. Each row in History says Race or Sim. When you have both kinds, a menu in the History header filters All, Races and Simulations.
 
@@ -383,7 +383,9 @@ It appears with your other races, with no heart rate. It shows the times of the 
 
 If you have a total and only some of the splits, the race shows the total, and the sheet says so before you press Save. The splits you gave are listed on the race's page. To add the rest later, open the race, press Edit and choose Change official result. Splits from the start that add up to the total are different: the race is kept as one you stopped there.
 
-If you have one recording from that day in the same format and division, with no official result yet, Roxxer asks whether the result belongs to it. In a relay it must be as the same member. A race counts before a simulation, and with more than one to choose from, Roxxer does not ask. Choose Add to my recording and it stays one race.
+If you have a recording from that day in the same format and division, with no official result yet, Roxxer asks whether the result belongs to it. In a relay it must be as the same member. A race counts before a simulation. Choose Add to my recording and it stays one race.
+
+If you raced twice that day and recorded both, Roxxer shows each recording with its start time and total, and you choose which one the result is for. If the result is for a race you did not record, choose Keep as its own race.
 
 QUESTION: Why do the official splits differ from mine?
 Link: results-records-and-corrections.html#why-do-the-official-splits-differ-from-mine
