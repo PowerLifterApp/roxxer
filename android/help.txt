@@ -339,14 +339,19 @@ When you first see a record, the card plays a short animation and one tap. Turn 
 QUESTION: How do I see my progress across races?
 Link: results-records-and-corrections.html#how-do-i-see-my-progress-across-races
 
-Press Progress on Races. It shows once you have two whole races, or two whole simulations, in the same format and division. Races and simulations are never mixed in one number. If you race in more than one format or division, choose which one at the top.
+Press Progress on Races. It shows once you have two whole races, or two whole simulations, in the same format and division. Races and simulations are never mixed in one number. Only Simulation and race puts one beside the other. If you race in more than one format or division, choose which one at the top.
 
 - Finish time splits each finish into stations, runs with transitions, and run 1. Run 1 is apart because its length differs between venues.
 - Furthest from your best needs three results. It compares the middle of your last three times at a station with your best one. A difference under 10 seconds or 5 %, whichever is larger, counts as close to your best, because two clocks can differ by that much. A slow floor or a crowd can be the reason for a larger one.
 - Press a station to see every time you have for it. With four results, it also says how that station and the others went that day, against your other results.
 - Transitions shows once two races have a transition time, from an official result or from your own taps.
+- Run fade shows how much runs 5 to 7 slowed against runs 2 to 4 in each result, with both times. A slower start also makes the fade smaller. A half course has no fade.
+- Heartbeats per run is your heart rate added up over a run: the average of runs 2 to 8 of each recording. A recording is left out when its heart rate has a gap of over a minute in one of those runs. Heat, sleep, caffeine, a loose watch and how hard you went all move it. It is not a measure of health or fitness. Heart rate stays on the phone that got the recording and in its backups.
+- Simulation and race puts each race beside the last simulation before it, if that was at most 26 weeks earlier. After three it says whether your races go faster or slower than the simulation before them. It is not a forecast.
 
-A relay you recorded shows your finish and your own stations, and no transitions. One you added shows the finish only. A past race with only a total counts for the finish time.
+Run fade and Heartbeats per run need two results. With three they show Lately, the middle of the last three shown there. With six they say whether it has changed since the three before. Under 10 seconds for the fade, or 5 % for the heartbeats, counts as about the same. A recording does not keep where you paused, so a run after a rest can look easier than it was.
+
+A relay you recorded shows your finish and your own stations, and no transitions, run fade, heartbeats or simulation beside a race. One you added shows the finish only. A past race with only a total counts for the finish time.
 
 QUESTION: How do I compare two races?
 Link: results-records-and-corrections.html#how-do-i-compare-two-races
